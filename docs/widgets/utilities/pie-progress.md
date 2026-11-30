@@ -56,7 +56,7 @@ The **Pie Progress Widget** in Astroid displays one or more animated circular pr
 #### 🔠 `Chart Label Size`
 - **Description**: The width/height of the inner label circle that holds the percentage value. A larger value makes the ring thinner.
 - **Range**: `50` – `1000` px
-- **Default behavior**: If not set, the label is `70%` of the Chart Size.
+- **Default**: `100px`. The stylesheet falls back to `70%` of the Chart Size only when no `--apb-label-size` override is generated.
 - **Responsive**: Yes
 - **Tip**: Keep it smaller than the Chart Size so the progress ring stays visible.
 

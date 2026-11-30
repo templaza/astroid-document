@@ -209,7 +209,7 @@ You can control the date format, typography, font size, line height, and visual 
 
 ## Icon Options
 
-![sbona-court-layout-builder.png](img/sbona-court-layout-builder.png)
+![timeline-widget-icon.png](img/timeline-widget-icon.png)
 
 The Icon Options section allows you to customize the appearance and behavior of icons used in the Timeline Widget.
 You can control the icon size, customize its normal and hover colors, and enable or disable icon linking. These options help you create a consistent visual style and improve the interactive experience of your timeline.

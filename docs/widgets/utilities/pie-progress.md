@@ -131,8 +131,8 @@ Controls how the pie charts are arranged in columns on different devices.
 - **Defaults**: `LG: 3`, `MD: 1`, `SM: 1`, `XS: 1`.
 
 #### ↕️ `Row Gutter` / ↔️ `Column Gutter`
-- Spacing between rows and columns: `Collapse`, `X-Small`, `Small`, `Medium`, `Large`, `X-Large` (or **Inherit**).
-- **Defaults**: `LG: Large`, others `Medium`.
+- Spacing between rows and columns: `Collapse`, `X-Small`, `Small`, `Medium`, `Large`, `X-Large` (or **Inherit**, except on `XS`).
+- **Defaults**: `XXL/XL: Inherit`, `LG: Large`, `MD/SM/XS: Medium`.
 
 ---
 

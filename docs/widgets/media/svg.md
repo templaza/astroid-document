@@ -57,9 +57,9 @@ After adding the widget, click the ⚙️ (settings) icon to open the configurat
 
 | Tab | Description |
 |-----|-------------|
-| **Settings** | Additional widget display settings. |
+| **Settings** | Spacing (margin/padding), background, border, alignment, and responsive visibility options. |
 | **Animation** | Add an entrance animation (e.g., fade, slide, zoom) with duration and delay when the SVG appears in the viewport. |
-| **Advanced** | Spacing (margin/padding), background, border, custom ID/classes, and responsive visibility options. |
+| **Advanced** | Configure the widget's dynamic content source. |
 | **Assignment** | Choose where the widget is displayed. |
 
 ---

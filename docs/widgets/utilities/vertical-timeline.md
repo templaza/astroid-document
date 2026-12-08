@@ -2,7 +2,9 @@
 sidebar_position: 16
 ---
 
-# Timeline
+# Vertical Timeline
+
+![vertical-timeline-widget-demo.png](img/vertical-timeline-widget-demo.png)
 
 The **Timeline Widget** in Astroid Framework allows you to create stunning vertical and horizontal timelines to showcase your achievements, personal journey, or company history directly.
 

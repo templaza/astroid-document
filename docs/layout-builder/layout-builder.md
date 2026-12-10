@@ -70,6 +70,7 @@ root
     * Alignment (left, center, right)
     * Padding & margin
     * Custom classes and IDs
+    * Custom CSS (see [Custom CSS for Elements](#custom-css-for-elements))
 
 ## Working with Layout Builder
 
@@ -95,6 +96,61 @@ root
    1.	Click inside a column
    2.	Choose from: Component, Module Position, or Widget
    3.	Configure the element’s name or settings
+
+:::tip[Editing sublayout elements]
+
+Sublayout elements have an edit button, so you can open their settings directly from the Layout Builder while you work on a layout. <!-- TODO: screenshot -->
+
+*Available since 3.6.2.*
+
+:::
+
+## Custom CSS for Elements
+
+*Available since 3.6.2.*
+
+Every element and widget has a **Custom CSS** option that lets you style that single element with your own SCSS or CSS, without editing template files or adding global styles.
+
+### Adding Custom CSS to an Element
+
+1. Open the **Layout** tab of your template style.
+2. Open the settings of the element or widget you want to style.
+3. Switch to the **Custom** tab.
+4. Enter your code in the **Custom CSS** field.
+5. Save your changes.
+
+<!-- TODO: screenshot -->
+
+### How It Works
+
+* **SCSS and CSS are both accepted.** The field is a code editor area, and you can use plain CSS or SCSS features such as nested selectors.
+* **Your code is compiled and minified.** Astroid compiles the SCSS and outputs compressed CSS.
+* **Your code is scoped automatically.** Astroid wraps everything you enter in the element’s own ID, so the styles only affect that element and its children. You do not need to write the element’s ID yourself.
+
+### Example
+
+Enter the following in the **Custom CSS** field:
+
+```scss
+color: red;
+.title {
+  font-size: 20px;
+}
+```
+
+Astroid scopes this code to the element and outputs minified CSS similar to the following (`#element-id` stands for the ID that Astroid generates for the element):
+
+```css
+#element-id{color:red}#element-id .title{font-size:20px}
+```
+
+Declarations written directly, such as `color: red;`, apply to the element itself. Nested selectors, such as `.title`, apply only to matching items inside the element.
+
+:::note
+
+Because the code is compiled as SCSS, make sure what you enter is valid SCSS or CSS.
+
+:::
 
 ## Responsive Configuration
 

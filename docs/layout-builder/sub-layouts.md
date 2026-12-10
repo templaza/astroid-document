@@ -49,6 +49,22 @@ You can see it appear
 
 ![add-sublayout-result.png](../../static/img/layout-builder/add-sublayout-result.png)
 
+## Quick Access to Sublayout Settings
+
+*Available since 3.6.2.*
+
+Once a sublayout has been added to your layout, its element now has an **Edit** button. Use it to open the sublayout's settings directly while you are working in the Layout Builder.
+
+1. Switch to `Layout` > `Layout`.
+2. Find the sublayout element you added to the layout.
+3. Click the **Edit** button on the sublayout element.
+
+<!-- TODO: screenshot of the Edit button on a sublayout element in the Layout Builder -->
+
+:::note
+The Edit button appears on sublayout elements only. In versions earlier than 3.6.2, the button is not available.
+:::
+
 ## How to Edit a Sub Layout
 
 If you want to edit your sublayout. Go back to Layout >> `Sub Layouts` >> Click to title to edit layout

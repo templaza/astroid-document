@@ -57,6 +57,12 @@ After you add the FormBuilder Widget to your layout, you’ll see several config
 
 ![form-builder-email-settings.jpg](../../../static/img/widgets/form-builder-email-settings.jpg)
 
+:::note Placeholders for fields that were not submitted (available since 3.6.2)
+You can use `{{field_name}}` placeholders in the **Email Subject**, **Email Body**, and **Email Headers**. If a field of the form was not submitted, its placeholder is replaced with an empty string in the email.
+
+This typically happens with a **Checkbox** group where nothing is ticked, because such a field is not sent with the form at all. Previously, the placeholder (for example `{{interests}}`) appeared literally in the email.
+:::
+
 ---
 
 ### 2. 💬 Submit Messages

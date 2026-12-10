@@ -55,9 +55,23 @@ Once added, you’ll see multiple configuration options:
 
 ### 📑 Grid Settings
 
-- **Columns**: Set how many columns to display articles in (e.g., 1, 2, 3)
+- **Columns**: Set how many columns to display articles in (e.g., 1, 2, 3). Columns can be set separately for each responsive breakpoint: extra small (`xs`), small (`sm`), medium (`md`), large (`lg`), extra large (`xl`) and extra extra large (`xxl`).
 - **Gutter**: Adjust spacing between articles
 - **Use Masonry**: Enable masonry layout for a Pinterest-style look
+
+#### Responsive column defaults
+
+The default number of columns is defined for the smaller breakpoints only:
+
+- `xs`, `sm` and `md`: **1** column
+- `lg`: **3** columns
+- `xl` and `xxl`: no fixed default. When these are set to **Inherit**, they follow the value of the smaller breakpoint (`lg`) instead of being fixed at 3.
+
+For example, if you set `lg` to 4 columns and leave `xl` and `xxl` on **Inherit**, the widget shows 4 columns on extra large and extra extra large screens as well. To use a different number of columns on those screens, set the `xl` and/or `xxl` value explicitly.
+
+:::note
+Available since 3.6.2: in earlier versions, `xl` and `xxl` stayed at 3 columns even when set to **Inherit**. Since 3.6.2, they follow the smaller breakpoint (`lg`) as described above.
+:::
 
 ### 🖼️ Image Settings
 

@@ -1,5 +1,5 @@
 ---
-sidebar_position: 18
+sidebar_position: 20
 ---
 
 # SVG
@@ -52,7 +52,7 @@ Purpose: Controls the width of the SVG graphic.
 
 Example: Width: 300px
 
-> Recommendation: Set a width appropriate to the available layout space. Avoid making logos unnecessarily large.
+> **Recommendation:** Set a width appropriate to the available layout space. Avoid making logos unnecessarily large.
 
 ### SVG Height
 Purpose: Controls the height of the SVG graphic.
@@ -67,7 +67,7 @@ Purpose: Controls the height of the SVG graphic.
 
 Example: 200px
 
-> Recommendation: Maintain the original aspect ratio of the SVG to prevent distortion or unwanted empty space.
+> **Recommendation:** Maintain the original aspect ratio of the SVG to prevent distortion or unwanted empty space.
 
 For example, if an SVG has an original aspect ratio of 3:2, a width of 300px corresponds to a height of 200px.
 
@@ -96,4 +96,4 @@ Purpose: Overrides the original SVG fill and stroke colors for light and dark mo
 - Leave the color setting empty to preserve the original SVG colors.
 - Some embedded styles and gradients may override the color customization.
 
-> Recommendation: Use colors that provide sufficient contrast against the background. Test the SVG in both light and dark modes.
+> **Recommendation:** Use colors that provide sufficient contrast against the background. Test the SVG in both light and dark modes.

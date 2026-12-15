@@ -2,9 +2,13 @@
 sidebar_position: 10
 ---
 
-# Gallery
+# UK Gallery
 
-The Gallery Widget in Astroid Framework is a visual content widget that allows you to display a collection of images in an attractive and responsive gallery layout. It is designed to showcase portfolios, photography, projects, products, events, team activities, and other visual content without requiring additional Joomla extensions.
+:::info Astroid Pro
+The **UK Gallery** widget is a Pro widget available in Astroid Pro.
+:::
+
+The UK Gallery widget in Astroid Framework is a visual content widget that allows you to display a collection of images in an attractive and responsive gallery layout. It is designed to showcase portfolios, photography, projects, products, events, team activities, and other visual content without requiring additional Joomla extensions.
 
 ## General Settings
 

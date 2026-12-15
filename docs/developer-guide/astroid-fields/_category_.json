@@ -1,0 +1,8 @@
+{
+  "label": "Astroid Fields",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Astroid Fields are the form fields you use in a widget's XML file to build its settings dialog. This section explains how the widget form works, then documents every field type: how it looks in the Layout Builder, which attributes it accepts, what value it saves, and how to read that value in your widget's PHP file."
+  }
+}

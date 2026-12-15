@@ -2,7 +2,11 @@
 sidebar_position: 16
 ---
 
-# Vertical Timeline
+# Timeline
+
+:::info Astroid Pro
+The **Timeline** widget is a Pro widget available in Astroid Pro.
+:::
 
 ![vertical-timeline-widget-demo.png](img/vertical-timeline-widget-demo.png)
 

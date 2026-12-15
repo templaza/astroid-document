@@ -4,7 +4,7 @@ sidebar_position: 2
 
 # Technical Requirement
 ## Requirements:
-- Joomla: 4.x, 5.x
+- Joomla: 4.x, 5.x, 6.x
 - PHP: 8.2+
 - Mysql: 8.0+ or Maria DB 10.4+
 

@@ -72,25 +72,23 @@ I am taking an example of a simple xml structure of Icons Widget below
     <element_type>widget</element_type>
     <form>
         <fields>
-            <fieldset name="general-settings" label="TPL_ASTROID_GENERAL_SETTINGS_LABEL" addfieldpath="/libraries/astroid/framework/fields">
+            <fieldset name="general-settings" label="TPL_ASTROID_GENERAL_SETTINGS_LABEL" addfieldprefix="Astroid\Field">
                 <field astroidgroup="general" type="astroidtext" label="Say Hi" name="statement"/>
             </fieldset>
-            <fieldset name="assignment-settings" label="TPL_ASTROID_ASSIGNMENT_SETTINGS_LABEL" addfieldpath="/libraries/astroid/framework/fields" articleData="false">
-                <field type="astroidlist" name="assignment_type" label="ASTROID_WIDGET_ASSIGN" default="1">
-                    <option value="1">ASTROID_WIDGET_ON_ALL_PAGES</option>
-                    <option value="0">ASTROID_WIDGET_NO_PAGES</option>
-                    <option value="2">ASTROID_WIDGET_SELECTED_PAGES</option>
-                </field>
-                <field ngShow="[assignment_type]==2" type="astroidassignment" label="ASTROID_ASSIGN_TO_MENU_ITEM" name="assignment"/>
+            <fieldset name="assignment-settings" label="TPL_ASTROID_ASSIGNMENT_SETTINGS_LABEL" addfieldprefix="Astroid\Field" articleData="false">
+                <field type="astroidlist" name="assignment_type" label="ASTROID_WIDGET_ASSIGN" list-type="assignment_types" default="1"/>
+                <field ngShow="[assignment_type]==2 || [assignment_type]==3" type="astroidassignment" label="ASTROID_ASSIGN_TO_MENU_ITEM" name="assignment"/>
             </fieldset>
         </fields>
     </form>
 </element>
 ```
 
+The `<form>` part is built with **Astroid Fields**. To learn how fieldsets, groups and conditions work, and which field types you can use, read [Astroid Fields](./astroid-fields/overview.md).
+
 ## The PHP Structure
 
-In PHP file you simply display what you want with widget. You can use `$param->get()` variable to call out the widget params defined in XML file. Let's see the example below.
+In PHP file you simply display what you want with widget. You can use `$params->get()` to read the widget params defined in the XML file. Each field type saves its value in its own format; see [Astroid Fields](./astroid-fields/overview.md#reading-values-in-the-widget-php-file). Let's see the example below.
 
 ```php
 <?php

@@ -58,7 +58,7 @@ I am taking an example of a simple xml structure of Icons Widget below
 
 * title (required): Declare the name of the Widget you want to create.
 * description: Declare the description of the Widget
-* icon (required): Font Awesome class you can find them at https://fontawesome.com/
+* icon (required): Font Awesome class you can find them at https://fontawesome.com/. Since Astroid 4.0.0 you can also give inline SVG code, see [Using an SVG icon](#using-an-svg-icon).
 * category (required): Declare the category of the Widget
 * element_type (required): There are 3 types of widget_type: `system, widget, article`. You can only choose 1 of the 3.
 
@@ -83,6 +83,29 @@ I am taking an example of a simple xml structure of Icons Widget below
     </form>
 </element>
 ```
+
+### Using an SVG icon
+
+*Available since 4.0.0.*
+
+Instead of a Font Awesome class, the `<icon>` tag can hold inline SVG code. Astroid shows it in the Layout Builder, the element picker and the element settings popup, at the same size as a font icon. You can write the `<svg>` directly inside `<icon>`:
+
+```xml
+<icon>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M12 7v5l3 3"/>
+    </svg>
+</icon>
+```
+
+Or wrap it in a CDATA block:
+
+```xml
+<icon><![CDATA[<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg>]]></icon>
+```
+
+Use `currentColor` for strokes and fills so the icon follows the text color of the admin interface. For safety, Astroid removes scripts, event handlers and links from the SVG before drawing it.
 
 The `<form>` part is built with **Astroid Fields**. To learn how fieldsets, groups and conditions work, and which field types you can use, read [Astroid Fields](./astroid-fields/overview.md).
 

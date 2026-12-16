@@ -116,7 +116,7 @@ The Layout Builder remembers your recent changes, so you can step back when you 
 
 Astroid keeps up to 50 steps. The history starts again when you load another layout, and undoing does not replace saving: click **Save** to keep your changes.
 
-<!-- TODO: screenshot of the Undo and Redo buttons -->
+![Undo and Redo buttons next to the device switcher](../../static/img/layout-builder/layout-builder-undo-redo.jpg)
 
 ## Custom CSS for Elements
 

@@ -28,7 +28,7 @@ The Template Options screen was redesigned to be easier to find your way around:
 * **Refined fields.** Color options show a compact swatch with its value for each color mode, and font size, letter spacing and line height use one value-and-unit control.
 * **In-app dialogs and notifications.** Confirmations, for example before deleting something, open in an Astroid dialog that names what will be removed. Messages are stacked, can be closed, and errors stay on screen longer.
 
-<!-- TODO: screenshot of the Template Options search in Astroid 4.0 -->
+![Searching for logo options in Template Options](../../static/img/get-started/template-options-search.jpg)
 
 ## Layout Builder
 

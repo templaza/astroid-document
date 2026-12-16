@@ -6,12 +6,16 @@ sidebar_position: 6
 
 Astroid 4.0.0 is a major update of the admin interface. Your templates, layouts and settings keep working as before: the changes are in how you edit them in **Template Options**, plus security hardening and new translations.
 
+:::info Release candidate
+Astroid 4.0.0 is first published as a release candidate, **4.0.0-rc1**, so the community can test it before the stable release. Try it on a staging or test site first, and report any problem on [GitHub Issues](https://github.com/templaza/astroid-framework/issues). The release candidate is not offered through the Joomla update screen, so install it manually as described below.
+:::
+
 ## Upgrading from Astroid 3
 
 Astroid 4.0 has the same [technical requirements](./technical-requirements.md) as Astroid 3.6 (Joomla 4, 5 or 6 and PHP 8.2+).
 
 1. Back up your site.
-2. Download the latest package from the [release page](https://github.com/templaza/astroid-framework/releases).
+2. Download the package from the [release page](https://github.com/templaza/astroid-framework/releases). During the test phase, pick the **4.0.0-rc1** pre-release.
 3. In your Joomla administrator, go to **System → Install → Extensions** and upload the package, the same way as in the [installation guide](./installation.md). It installs over your current version.
 4. Open **System → Templates → Site Template Styles**, edit an Astroid template style and check that Template Options loads.
 

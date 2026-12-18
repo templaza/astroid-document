@@ -75,7 +75,7 @@ The Audio, Video, Gallery, Quote and Review layouts now escape their output. Raw
 :::
 
 :::tip
-If you use the Audio, Video, Gallery, Quote or Review article types, we recommend updating to Astroid Framework 3.6.3. This release fixes a stored XSS vulnerability in the article type fields.
+If you use the Audio, Video, Gallery, Quote or Review article types, we recommend updating to Astroid Framework 3.6.3. This release fixes a stored XSS vulnerability in the article type fields ([CVE-2026-141968](../security-update/CVE-2026-141968.md)).
 :::
 
 ### 2.4. Review

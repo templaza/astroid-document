@@ -18,13 +18,16 @@ The Typography feature in Astroid Framework allows you to easily customize fonts
 
 ## Typography Options
 
+The template typography options are available for the following elements: **Body**, **Menu**, **Sub Menu**, **Logo** and **Logo Tag Line**. Each of them provides the options below.
+
 - **Font Family**: Choose from System Fonts, Google Fonts, or Local Fonts.
   - **System Fonts**: Select from a list of common system fonts.
   - **Google Fonts**: Browse and select from the extensive Google Fonts library.
   - **Local Font**: Upload and use your own custom font files.
 - **Alt Font Family**: Set an alternative font family that will be used if the primary font is unavailable.
 - **Font Size**: Set the base font size for your website. This will be applied to all text elements unless overridden by specific styles.
-- **Line Height**: Adjust the line height for better readability. This setting affects the vertical spacing between lines of text.
+- **Line Height**: Adjust the line height for better readability. This setting affects the vertical spacing between lines of text. 
+  - In the Body, Menu, Sub Menu, Logo and Logo Tag Line options, Line Height has no forced default value. If you leave it empty, it stays unset and the value is inherited. A line height is applied only when you set one.
 - **Font Weight**: Choose the font weight (e.g., 100, 200,... 900) to control the thickness of the text.
 - **Text Transform**: Apply text transformations such as uppercase, lowercase, or capitalize to your text.
 - **Letter Spacing**: Adjust the spacing between characters in your text for better legibility.
@@ -32,6 +35,15 @@ The Typography feature in Astroid Framework allows you to easily customize fonts
 - **Font Style**: Choose between bold, italic, or underline styles for your text.
 
 ![typography.jpg](../../static/img/styling/typography.jpg)
+
+:::note Available since 3.6.3
+Starting with Astroid Framework 3.6.3:
+
+- Forced Line Height defaults were removed from the template typography options for Body, Menu, Sub Menu, Logo and Logo Tag Line. Line Height is left unset (inherited) unless you set it.
+- The typography field now correctly honors a configured line-height default. Previously, this default was ignored.
+
+If your site relied on the previous forced Line Height values, set the Line Height explicitly in the relevant typography option after updating.
+:::
 
 ## How to use local font
 

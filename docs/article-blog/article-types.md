@@ -60,6 +60,24 @@ In the **Article Type** field, you can choose from the following types:
   - `SoundCloud Embed Code`: Paste the embed HTML code.
   - `Spotify URI`: Enter the Spotify song URI.
 
+#### Field validation on save
+
+*Available since 3.6.3.*
+
+The `SoundCloud Embed Code` and `Spotify URI` fields are validated when you save the article:
+
+- **SoundCloud Embed Code**: Astroid rebuilds the embed itself from the code you paste, and only accepts player URLs from `w.soundcloud.com`. Any other URL or markup is stripped or rejected.
+- **Spotify URI**: The song URI is validated on save.
+- **Existing articles**: Embed codes saved before 3.6.3 keep working.
+
+:::note
+The Audio, Video, Gallery, Quote and Review layouts now escape their output. Raw HTML pasted into the fields of these article types is no longer rendered.
+:::
+
+:::tip
+If you use the Audio, Video, Gallery, Quote or Review article types, we recommend updating to Astroid Framework 3.6.3. This release fixes a stored XSS vulnerability in the article type fields ([CVE-2026-141968](../security-update/CVE-2026-141968.md)).
+:::
+
 ### 2.4. Review
 
 - Designed for product, service, or content reviews.

@@ -24,9 +24,9 @@ You can use it on any **section**, **row**, **column** or **widget** in the Layo
 | **Animation** | The effect to play. Choose **None** to turn the animation off. The other settings appear when an effect is selected. |
 | **Animation Delay** | Time in **milliseconds** to wait before the effect starts. Default `500`. |
 | **Animation Duration** | How long the effect takes, in **milliseconds**. Default `500`. |
-| **Animation Loop** (Pro) | Plays the effect again every time the item scrolls back into view. |
-| **Stagger Time** (Pro) | Time in **milliseconds** between the items selected by **Animation Element**, so they appear one after another. Default `200`. |
-| **Animation Element** (Pro) | A CSS selector, for example `.card`. The effect is applied to each matching element inside the item, instead of to the item itself. |
+| **Animation Loop** (Pro) | Plays the effect again every time the item scrolls back into view. It can be used with or without **Animation Element**. |
+| **Stagger Time (ms)** (Pro) | Time in **milliseconds** between the items selected by **Animation Element**, so they appear one after another. Default `200`. The unit is shown in the field label. |
+| **Animation Element** (Pro) | A CSS selector, for example `.card`. The effect is applied to each matching element inside the item, instead of to the item itself. Use it to animate the parts of a block one by one, together with **Stagger Time (ms)**. Leave it empty to animate the item itself. |
 
 ### Available effects
 
@@ -51,19 +51,19 @@ The effects come from [Animate.css](https://animate.style/), grouped as in the d
 ## Animate the items inside a block (Pro)
 
 :::info Astroid Pro
-**Animation Loop**, **Stagger Time** and **Animation Element** need Astroid Pro. In the free version they show an upgrade notice instead:
+**Animation Loop**, **Stagger Time (ms)** and **Animation Element** need Astroid Pro. In the free version they show an upgrade notice instead:
 
 ![The Pro settings in the free version](/img/layout-builder/animation/animation-basic-free.png)
 :::
 
-With **Animation Element** you can animate the parts of a widget one by one, for example the cards of a grid:
+**Animation Element** tells Astroid which parts of the item to animate. Instead of animating the whole widget, the effect is applied to every element inside it that matches your CSS selector. This lets you animate the parts of a widget one by one, for example the cards of a grid:
 
 1. Set **Animation** to an entrance effect, for example `fadeInUp`.
 2. Set **Animation Element** to the class of the items, for example `.card`.
-3. Set **Stagger Time**, for example `300`. Items on the same line now start 300 ms after each other. Items on a new line start their own sequence when they scroll into view.
+3. Set **Stagger Time (ms)**, for example `300`. Items on the same line now start 300 ms after each other. Items on a new line start their own sequence when they scroll into view.
 
 :::note
-In Astroid 3.6.2, **Animation Loop** only works together with **Animation Element**. On an item without **Animation Element**, the effect plays once even when the loop is turned on.
+**Animation Element** is optional. Since Astroid 3.6.3, **Animation Loop** works safely when no **Animation Element** is set and no longer breaks the animation. In Astroid 3.6.2, **Animation Loop** only worked together with **Animation Element**: on an item without it, the effect played once even when the loop was turned on.
 :::
 
 ## Tips

@@ -105,6 +105,19 @@ Sublayout elements have an edit button, so you can open their settings directly 
 
 :::
 
+## Undo and Redo
+
+*Available since 4.0.0.*
+
+The Layout Builder remembers your recent changes, so you can step back when you move, add or remove something by mistake.
+
+* Click the **Undo** or **Redo** button next to the device switcher, above the first section.
+* Or use the keyboard: **Ctrl + Z** (**Cmd + Z** on macOS) to undo, and **Ctrl + Y** or **Ctrl + Shift + Z** (**Cmd + Shift + Z** on macOS) to redo.
+
+Astroid keeps up to 50 steps. The history starts again when you load another layout, and undoing does not replace saving: click **Save** to keep your changes.
+
+![Undo and Redo buttons next to the device switcher](../../static/img/layout-builder/layout-builder-undo-redo.jpg)
+
 ## Custom CSS for Elements
 
 *Available since 3.6.2.*

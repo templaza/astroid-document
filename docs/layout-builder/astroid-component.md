@@ -77,6 +77,8 @@ What happens when a widget is turned off:
 - It is no longer offered when you add an element, in the Layout Builder of Template Options and in the Front-end Builder.
 - Layouts that already use the widget are not changed. The widget still shows on your site, and you can still edit or remove it in the builders.
 
+The **Used in** column tells you how many saved layouts hold a widget and names the first of them, so you can check before you turn a widget off. Layouts with changes that are not saved yet are not counted.
+
 **Component Area**, **Messages** and **Module Position** are always on, because page layouts need them.
 
 :::note

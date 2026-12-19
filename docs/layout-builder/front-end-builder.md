@@ -53,6 +53,8 @@ Elements that are turned off in **Components → Astroid → Widgets** are not i
 
 ![The line with a plus between two sections](../../static/img/layout-builder/front-end-builder-add-section.png)
 
+When you edit a page layout, the same dialog lists your **Sub layouts** below the columns. Click a sub layout to add a new section that shows it.
+
 ## Edit a part
 
 1. Click a part in the page, or click its line in the **Structure** list.
@@ -61,6 +63,18 @@ Elements that are turned off in **Components → Astroid → Widgets** are not i
 4. Click **Save** when you are happy with the result.
 
 Until you click **Save**, visitors keep seeing the saved layout.
+
+## Type text in the page
+
+You can change the text of a **Heading**, a **Text** and other elements directly in the page:
+
+1. Double-click the text in the page. A dashed frame shows the text you are editing.
+2. Type. In a **Text** element, press **Enter** to start a new paragraph.
+3. To finish, click outside the text. In a one-line text such as a heading you can also press **Enter**. Press **Esc** to get the old text back.
+
+The settings of an element show the note **Double-click the text in the page to type it there.** when its text can be changed this way. Text that the element changes before it shows it, and lists of items such as the buttons of a **Button** element, are edited in the settings.
+
+![A heading that is typed in the page](../../static/img/layout-builder/front-end-builder-type-text.png)
 
 ## The toolbar of a part
 

@@ -48,7 +48,7 @@ Elements that are turned off in **Components → Astroid → Widgets** are not i
 
 ## Add a section
 
-- Click **+** in the top bar and choose the columns of the new section. It is added at the end of the page.
+- Open the **Structure** tab, click **Add Section** below the list and choose the columns of the new section. It is added at the end of the page.
 - To add a section between two sections, move the pointer to the border between them in the page. A line with a **+** appears. Click it and choose the columns.
 
 ![The line with a plus between two sections](../../static/img/layout-builder/front-end-builder-add-section.png)
@@ -69,12 +69,24 @@ Until you click **Save**, visitors keep seeing the saved layout.
 You can change the text of a **Heading**, a **Text** and other elements directly in the page:
 
 1. Double-click the text in the page. A dashed frame shows the text you are editing.
-2. Type. In a **Text** element, press **Enter** to start a new paragraph.
+2. Type. In a **Text** element, press **Enter** to start a new paragraph. **Ctrl+B**, **Ctrl+I** and **Ctrl+U** (**Cmd** on a Mac) make the selected text bold, italic or underlined.
 3. To finish, click outside the text. In a one-line text such as a heading you can also press **Enter**. Press **Esc** to get the old text back.
 
 The settings of an element show the note **Double-click the text in the page to type it there.** when its text can be changed this way. Text that the element changes before it shows it, and lists of items such as the buttons of a **Button** element, are edited in the settings.
 
 ![A heading that is typed in the page](../../static/img/layout-builder/front-end-builder-type-text.png)
+
+## Drag the padding
+
+You can change the space above and below the content of a section or an element with the mouse:
+
+1. Click the section or the element. A handle appears at its upper edge and at its lower edge.
+2. Drag a handle down to make the padding larger, or up to make it smaller. A label shows the value in px.
+3. Release the mouse. The value is written to the **Padding** setting of that part.
+
+When you preview a smaller screen size, the value is set for that screen size only. Padding left and right, and the margin, are changed in the settings.
+
+![The padding of a heading is dragged](../../static/img/layout-builder/front-end-builder-drag-padding.png)
 
 ## The toolbar of a part
 

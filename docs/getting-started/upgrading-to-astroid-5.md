@@ -23,6 +23,10 @@ This page explains what changes when you upgrade from Astroid 3 and what you sho
 
 ## How to upgrade
 
+:::warning
+Astroid 5 needs **Joomla 5 or 6**. It does not support Joomla 4. Stay on Astroid 4 until you have updated Joomla.
+:::
+
 1. Make a backup of your site (files and database).
 2. Install the Astroid 5 package like any other extension, or use the Joomla updater. See [Installation](./installation.md).
 3. Open **Components → Astroid** and look at the **System** card. All lines should be green.

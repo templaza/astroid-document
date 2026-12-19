@@ -86,3 +86,7 @@ location ~ ^/media/(templates/site/[^/]+|mod_astroid_layout)/params/ { deny all;
 
 - Keep shipping your default layouts as files in the template's `astroid` folder. Nothing changes here.
 - Read and write layouts through the `Astroid\Layout\Repository` class instead of reading the JSON files directly. It returns the right storage for the site.
+
+## Assignment settings moved
+
+In Astroid 5 an element no longer has an **Assignment** tab. You find the same settings as the last group of its **Advanced** tab. Pages of this documentation that still name the Assignment tab describe Astroid 4.

@@ -88,6 +88,14 @@ When you preview a smaller screen size, the value is set for that screen size on
 
 ![The padding of a heading is dragged](../../static/img/layout-builder/front-end-builder-drag-padding.png)
 
+## Drag the width of columns
+
+1. Click a column, or an element in it. A handle appears on each border between two columns of that row.
+2. Drag a handle to the left or to the right. The two columns beside it change their width in steps of the 12 column grid, and a label shows both widths.
+3. Release the mouse. The widths are saved for the screen size that is shown. A column cannot get narrower than 1.
+
+![The border between two columns is dragged](../../static/img/layout-builder/front-end-builder-drag-columns.png)
+
 ## The toolbar of a part
 
 Move the pointer over a part in the page to see its toolbar in the corner of the part. You do not have to click first. This is useful for elements that fill their space with a frame of another site, such as **Map** or **Video**.

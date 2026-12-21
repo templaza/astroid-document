@@ -86,6 +86,8 @@ This typically happens with a **Checkbox** group where nothing is ticked, becaus
 
 ![form-builder-policy-options.jpg](../../../static/img/widgets/form-builder-policy-options.jpg)
 
+For details on how the CAPTCHA and the other built-in protections work, see [Spam Protection and Security](#️-spam-protection-and-security).
+
 ---
 
 ### 4. 🎨 Button Options
@@ -142,6 +144,41 @@ You can define multiple options, set default selected, etc.
 
 ---
 
+## 🛡️ Spam Protection and Security
+
+The Form Builder includes several built-in protections against spam and abuse. Only the CAPTCHA is an option you switch on; the other protections work automatically.
+
+:::info Available since 4.0.0
+The single-use CAPTCHA, the submission limit, the honeypot field, and the escaped mail output are part of the security fixes in Astroid 4.0.0. They affect Astroid 3.6.3 and earlier, and 4.0.0-rc1, so update if you still run one of those versions. As always, back up your site before you update.
+:::
+
+### Math CAPTCHA
+
+When **Enable CAPTCHA** is turned on in [Policy Options](#3--policy-options), the form uses the built-in math challenge. The challenge is checked strictly:
+
+- **Each challenge can be answered only once.** A challenge that has already been answered cannot be reused to send another submission.
+- **A missing challenge always fails.** A submission that arrives without a challenge is rejected, so the CAPTCHA cannot be skipped.
+
+You do not need to configure anything beyond turning the option on.
+
+### Submission Limit
+
+Each visitor can send a form **at most 10 times in 10 minutes**. This limit is always active and cannot be turned off in the widget settings. It prevents a single visitor from flooding your inbox with submissions.
+
+### Honeypot Field
+
+The form contains a **hidden honeypot field** that normal visitors never see or fill in. Simple spam bots that fill in every field they find are caught by it. **No setup is needed**: the field is added to the form automatically.
+
+### Escaped Mail Output
+
+The output of the Form Builder email is **escaped**, so you do not need to do anything extra to make the content of submitted forms safe to include in the message.
+
+:::tip
+The honeypot field and the submission limit work together with the CAPTCHA. For public forms, keep **Enable CAPTCHA** turned on for the strongest protection.
+:::
+
+---
+
 ## 📋 Display Control (Assignment)
 
 Choose **where** your form appears:
@@ -172,3 +209,4 @@ Choose **where** your form appears:
 - Use variables like `{{email}}`, `{{subject}}` inside your email settings.
 - If emails are not received, check your **spam folder** or **email server settings**.
 - Always enable CAPTCHA for public forms to block spam.
+- See [Spam Protection and Security](#️-spam-protection-and-security) for the protections that are built in, such as the submission limit and the honeypot field.

@@ -10,6 +10,8 @@ You can find the Astroid Captcha plugin in the Plugin list, choose a captcha typ
 
 ![astroid-captcha-plugin.png](../../static/img/extensions/astroid-captcha-plugin.png)
 
+> 🔒 **Security update:** Astroid 4.0.0 fixes a captcha bypass in the built-in math captcha. We recommend that all Astroid 3.6.x users update to 4.0.0 (as well as 4.0.0-rc1 users). Back up your site before you update. See [Math Captcha Behavior](#math-captcha-behavior) for details.
+
 ## How to enable Astroid Captcha
 
 After choosing a captcha type, you can go to Global Configurations > Site > Default Captcha > Select Astroid Captcha > Save.
@@ -29,6 +31,21 @@ You’ll find settings under:
 - `Default` – Uses Astroid’s basic CAPTCHA
 - `reCaptcha` – Google’s spam protection
 - `Turnstile` – Cloudflare’s privacy-first CAPTCHA
+
+---
+
+## Math Captcha Behavior
+
+*Available since 4.0.0.*
+
+The built-in math captcha of the Astroid Captcha plugin (also used by the Form Builder) is stricter in Astroid 4.0.0:
+
+- **Each challenge can be answered only once.** If an answer is submitted again for a challenge that was already answered, the check fails.
+- **A missing challenge always fails.** A request that is sent without a challenge is rejected.
+
+In earlier versions (Astroid 3.6.3 and earlier, and 4.0.0-rc1), the captcha could be passed without solving it, or an answer could be reused. This is fixed in 4.0.0.
+
+> ⚠️ **Recommended update:** If you are using Astroid 3.6.x, we recommend updating to 4.0.0 because of this captcha bypass fix. Back up your site before you update.
 
 ---
 

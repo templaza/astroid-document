@@ -29,13 +29,26 @@ root
 
 ![layout-builder.jpg](../../static/img/layout-builder/layout-builder.jpg)
 
+<!-- TODO: screenshot - replace layout-builder.jpg if it shows the pre-4.0 interface (section cards with a header, element names) -->
+
+### Interface
+
+*Updated in 4.0.0.*
+
+The Layout Builder interface has been refined in Astroid 4.0:
+
+* **Sections are shown as cards.** Each section card has a header that displays the section name together with the section actions.
+* **Row, column and element actions are easier to see.** They also work with keyboard focus and touch, so you can use them without a mouse.
+* **Elements show their name** instead of the internal element type.
+* **Undo and redo** are available next to the device switcher (see [Undo and Redo](#undo-and-redo)).
+
 ## Layout Hierarchy Breakdown
 
 * **Root**: The top-level container for your layout.
   * The top-level container that holds all sections.
   * Usually corresponds to the entire template layout.
   * Not editable directly but serves as the parent container.
-* **Sections**: A section is a major block of layout, commonly used to separate different parts of the page like Header, Main Content, Footer, etc.
+* **Sections**: A section is a major block of layout, commonly used to separate different parts of the page like Header, Main Content, Footer, etc. In the Layout Builder, each section is displayed as a card with its name and actions in the card header.
   * Parent: root
   * Children: rows
   * Configurable Properties:
@@ -61,7 +74,7 @@ root
     * Background (color/image/video)
     * Padding & margin
     * Custom classes and IDs
-* **Elements**: Elements are the actual content blocks within columns, such as text, images, modules, etc.
+* **Elements**: Elements are the actual content blocks within columns, such as text, images, modules, etc. In the Layout Builder, each element displays its name instead of its internal type.
   * Parent: col
   * Children: none (elements are leaf nodes)
   * Configurable Properties:
@@ -109,12 +122,14 @@ Sublayout elements have an edit button, so you can open their settings directly 
 
 *Available since 4.0.0.*
 
-The Layout Builder remembers your recent changes, so you can step back when you move, add or remove something by mistake.
+The Layout Builder remembers your recent changes, so you can step back when you move, add or remove something by mistake. Astroid keeps up to 50 steps.
 
-* Click the **Undo** or **Redo** button next to the device switcher, above the first section.
-* Or use the keyboard: **Ctrl + Z** (**Cmd + Z** on macOS) to undo, and **Ctrl + Y** or **Ctrl + Shift + Z** (**Cmd + Shift + Z** on macOS) to redo.
+* Click the **Undo** or **Redo** button next to the device switcher.
+* Or use the keyboard:
+  * **Undo**: **Ctrl + Z** (**Cmd + Z** on macOS).
+  * **Redo**: **Ctrl + Y**, or **Ctrl + Shift + Z** (**Cmd + Shift + Z** on macOS).
 
-Astroid keeps up to 50 steps. The history starts again when you load another layout, and undoing does not replace saving: click **Save** to keep your changes.
+Undoing does not replace saving: click **Save** to keep your changes.
 
 ![Undo and Redo buttons next to the device switcher](../../static/img/layout-builder/layout-builder-undo-redo.jpg)
 
@@ -179,6 +194,8 @@ The Layout Builder allows you to configure how your layout behaves on different 
 ![responsive-layout-icons.jpeg](../../static/img/layout-builder/responsive-layout-icons.jpeg)
 
 ![responsive-layout-selected.jpeg](../../static/img/layout-builder/responsive-layout-selected.jpeg)
+
+<!-- TODO: screenshot - check whether the responsive screenshots above show the pre-4.0 interface and update them if needed -->
 
 ## Saving and Applying Layouts
 

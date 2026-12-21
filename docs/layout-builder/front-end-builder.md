@@ -153,6 +153,10 @@ If you open a layout that another user is editing, you see who is editing it and
 
 If a layout stays checked out, for example because the browser was closed, an administrator can check it in on the list of layouts in **Components → Astroid**. See [The Astroid component](./astroid-component.md#check-a-layout-in).
 
+## Create a page with AI
+
+With an API key of an AI provider you can describe a page and let the AI build it section by section. See [Create pages with AI (Beta)](./create-pages-with-ai.md).
+
 ## Free or Pro
 
 The Front-end Builder is part of the free Astroid Framework. You do not need Astroid Pro to use it.

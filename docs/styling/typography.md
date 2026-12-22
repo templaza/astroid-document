@@ -57,3 +57,27 @@ Here is an example that you can follow to add your own local font:
 2. Go to Template options \> Typography \> Font Family \> Select Local tab & choose your custom font
 
 ![select-local-font.jpg](../../static/img/styling/select-local-font.jpg)
+
+## How to serve Google Fonts from your own server
+
+By default, the browser of every visitor loads Google Fonts from Google, which sends the visitor's IP address to Google. If you want to avoid this, for example because of the GDPR, let your own server deliver the fonts.
+
+:::note
+This option is available in Astroid Framework releases after 4.0.0.
+:::
+
+1. Go to **System → Plugins** and open **System - Astroid Plugin**.
+2. Set **Google Fonts Loading** to **Local** and save.
+3. Clear the Joomla cache, then open the pages of your site once. Your server downloads each font the first time a page needs it, so the first visit can take a few seconds.
+
+You keep choosing Google Fonts in the typography options as before. Good to know:
+
+- The fonts are stored in `media/astroid_fonts`. They stay there when you update Astroid. To download them again, delete this folder.
+- Your server must be able to connect to `fonts.googleapis.com` and `fonts.gstatic.com` to download the fonts, and must be able to write to the `media` folder.
+- If a download fails, Astroid does not load the font from Google. The page uses the **Alt Font Family** or a browser font, and Astroid tries again after 10 minutes.
+- Fonts with very many files, such as Chinese or Japanese fonts, can need several page visits until they are complete.
+- The font preview in the typography options is hidden, because it loads the fonts from Google.
+
+Astroid does not change Google Fonts that you added yourself in custom code or custom CSS, or that other extensions load. To check your site, open the **Network** tab of your browser's developer tools and look for `fonts.googleapis.com` and `fonts.gstatic.com`.
+
+Other services can also receive visitor data. For Font Awesome, set **Font Awesome Loading** to **Local** in the same plugin.

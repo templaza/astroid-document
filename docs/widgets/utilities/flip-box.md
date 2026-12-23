@@ -1,13 +1,15 @@
 ---
 sidebar_position: 26
+sidebar_class_name: badge-astroid-5
+description: "Astroid 5 only. How to use the Flip Box widget."
 ---
 
 # Flip Box
 
 The **Flip Box** widget shows boxes that turn around on hover, on a tap or when they get the keyboard focus. The front draws attention, the back has the details.
 
-:::info
-This widget is part of **Astroid 5**. It is not available in Astroid 4.
+:::warning[Astroid 5 only]
+This widget works only with **Astroid 5** or newer. If you use Astroid 4 or older, you will not find it in the Layout Builder.
 :::
 
 ![Three boxes, the first one shows its back](/img/widgets/v5/flip-box.png)

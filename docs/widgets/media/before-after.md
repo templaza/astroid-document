@@ -7,7 +7,7 @@ sidebar_position: 14
 The **Before / After** widget compares two images with a handle that visitors move, for example for renovations, cleaning or photo editing.
 
 :::info
-This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md), from the first release after 1.3.1.
+This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md), from the first release after 1.3.1. It works with **Astroid 4 and Astroid 5**.
 :::
 
 ![Two images with a handle between them](/img/widgets/v5/before-after.jpg)

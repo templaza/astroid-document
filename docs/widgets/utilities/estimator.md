@@ -7,7 +7,7 @@ sidebar_position: 28
 The **Estimator** widget lets visitors work out a price, a saving or an amount of time from a few questions.
 
 :::info
-This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md), from the first release after 1.3.1.
+This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md), from the first release after 1.3.1. It works with **Astroid 4 and Astroid 5**.
 :::
 
 ![A price calculator for cleaning](/img/widgets/v5/estimator.png)

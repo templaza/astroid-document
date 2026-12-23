@@ -7,7 +7,7 @@ sidebar_position: 31
 The **Content Filter** widget adds buttons and a search field that filter an [Articles](../joomla/articles.md) or [Grid](./grid.md) widget without loading the page again.
 
 :::info
-This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md), from the first release after 1.3.1.
+This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md), from the first release after 1.3.2.
 :::
 
 :::warning[Filter buttons: Astroid 5 only]

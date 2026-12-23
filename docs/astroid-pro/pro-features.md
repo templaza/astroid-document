@@ -42,7 +42,7 @@ These widgets appear in **Template Options → Layout → Add Element** when Ast
 | [UK Pricing Table](../widgets/uikit/uk-pricing-table.md) | UI Kit | UIkit pricing tables |
 | [UK Slider](../widgets/uikit/uislider.md) | UI Kit | Responsive UIkit slideshow with touch and swipe support |
 
-Before / After, Content Filter, Estimator, Events, Finder, Hotspot, Lottie and Popup come with the first release after 1.3.1. They work with Astroid 4 and Astroid 5, except for the filter buttons of Content Filter, which need Astroid 5.
+Before / After, Content Filter, Estimator, Events, Finder, Hotspot, Lottie and Popup come with the first release after 1.3.2. They work with Astroid 4 and Astroid 5, except for the filter buttons of Content Filter, which need Astroid 5.
 
 ## Pro features in the Layout Builder
 

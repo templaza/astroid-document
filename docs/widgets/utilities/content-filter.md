@@ -1,0 +1,40 @@
+---
+sidebar_position: 31
+---
+
+# Content Filter
+
+The **Content Filter** widget adds buttons and a search field that filter an [Articles](../joomla/articles.md) or [Grid](./grid.md) widget without loading the page again.
+
+:::info
+This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md), from the first release after 1.3.1.
+:::
+
+![Filter buttons and a search field above a grid](/img/widgets/v5/content-filter.png)
+
+## Add the widget
+
+1. Open **Template Options → Layout**.
+2. Click **Add Element** in the column where you want it.
+3. Choose **Content Filter** in the **Utility** category.
+
+## Set it up
+
+1. Put **Content Filter** above the Articles or Grid widget. It filters the next one on the page.
+2. Give the items something to filter by:
+   - Articles use their Joomla **tags** or their **category**.
+   - Grid items use their **Filter Labels**. Separate them with a comma, for example `Kitchen, New`.
+
+The tags, categories and labels need Astroid 5. With Astroid 4 only the search field works.
+
+## Settings
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| **Filter by** | Tags | **Tags**, **Category (articles only)** or **Search field only**. |
+| **Text of the first Button** | | The button that shows everything. |
+| **Show the Number of Items** | Off | |
+| **Search Field** | Off | Filters by the text of the items. Accents do not matter. |
+| **ID of the Widget** | | To filter another widget than the next one, enter its **Custom ID**. |
+
+The filter works on the items that are on the page. It does not look at articles on other pages of a list.

@@ -48,7 +48,7 @@ The **Map Widget** in Astroid Framework allows you to embed interactive Google M
 | Field | Description |
 |-------|-------------|
 | **Map Options / Multiple Maps** | Groups for organizing options. No input required. |
-| **Map Type Option** (`map_option`) | Choose between `Basic` or `Advanced` mode. |
+| **Map Type Option** (`map_option`) | Choose between `Basic` or `Advanced` mode. Astroid 5 also has `OpenStreetMap (no API key)`, which takes coordinates and needs no Google key. |
 | **Location (Basic Mode)** | Input a location name (e.g., `Big Ben London, UK`). |
 | **Map Coordinates (Advanced Mode)** | Input latitude and longitude (e.g., `23.755349,90.375961`). |
 | **Map Type** | Choose map style: Roadmap, Satellite, Hybrid, or Terrain. |

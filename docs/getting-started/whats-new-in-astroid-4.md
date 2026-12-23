@@ -4,7 +4,7 @@ sidebar_position: 6
 
 # What's New in Astroid 4.0
 
-Astroid 4.0.0 is the stable release of a major update of the admin interface. Your templates, layouts and settings keep working as before: the changes are in how you edit them in **Template Options**, plus security hardening and new translations. Astroid 4.0 works with Joomla 4.4, 5 and 6 on PHP 8.2 – 8.4.
+Astroid 4.0.0 is the stable release of a major update of the admin interface. Your templates, layouts and settings keep working as before: the changes are in how you edit them in **Template Options**, plus security hardening and new translations. Astroid 4.0 works with Joomla 4.4, 5 and 6 on PHP 8.2 – 8.5.
 
 :::warning Important security update
 Astroid 4.0.0 contains important security fixes. **All users of Astroid 3.6.x and 4.0.0-rc1 should update.** As always, back up your site before you update. See [Security fixes](#security-fixes) for a summary.
@@ -12,7 +12,7 @@ Astroid 4.0.0 contains important security fixes. **All users of Astroid 3.6.x an
 
 ## Upgrading from Astroid 3
 
-Astroid 4.0 works with Joomla 4.4, 5 and 6 on PHP 8.2 – 8.4. See the [technical requirements](./technical-requirements.md) for details.
+Astroid 4.0 works with Joomla 4.4, 5 and 6 on PHP 8.2 – 8.5. See the [technical requirements](./technical-requirements.md) for details.
 
 1. Back up your site.
 2. Download the **4.0.0** package from the [release page](https://github.com/templaza/astroid-framework/releases).

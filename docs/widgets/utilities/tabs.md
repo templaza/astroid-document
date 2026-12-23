@@ -1,13 +1,15 @@
 ---
 sidebar_position: 21
+sidebar_class_name: badge-astroid-5
+description: "Astroid 5 only. How to use the Tabs widget."
 ---
 
 # Tabs
 
 The **Tabs** widget puts content in tabs, so that visitors see one part at a time. Use it for product details, opening hours of several places or anything too long to show at once.
 
-:::info
-This widget is part of **Astroid 5**. It is not available in Astroid 4.
+:::warning[Astroid 5 only]
+This widget works only with **Astroid 5** or newer. If you use Astroid 4 or older, you will not find it in the Layout Builder.
 :::
 
 ![Three tabs with icons](/img/widgets/v5/tabs.png)

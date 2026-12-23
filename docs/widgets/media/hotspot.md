@@ -7,7 +7,7 @@ sidebar_position: 13
 The **Hotspot** widget puts markers on an image. A click on a marker opens a card with a text, an image and a link.
 
 :::info
-This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md), from the first release after 1.3.1.
+This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md), from the first release after 1.3.1. It works with **Astroid 4 and Astroid 5**.
 :::
 
 ![An image with two markers and an open card](/img/widgets/v5/hotspot.jpg)

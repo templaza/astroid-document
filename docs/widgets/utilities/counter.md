@@ -1,13 +1,15 @@
 ---
 sidebar_position: 22
+sidebar_class_name: badge-astroid-5
+description: "Astroid 5 only. How to use the Counter widget."
 ---
 
 # Counter
 
 The **Counter** widget shows numbers that count up when they scroll into view, for example customers, projects or years of experience.
 
-:::info
-This widget is part of **Astroid 5**. It is not available in Astroid 4.
+:::warning[Astroid 5 only]
+This widget works only with **Astroid 5** or newer. If you use Astroid 4 or older, you will not find it in the Layout Builder.
 :::
 
 ![Three numbers with icons and titles](/img/widgets/v5/counter.png)

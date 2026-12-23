@@ -1,13 +1,15 @@
 ---
 sidebar_position: 23
+sidebar_class_name: badge-astroid-5
+description: "Astroid 5 only. How to use the Table widget."
 ---
 
 # Table
 
 The **Table** widget turns cells copied from Excel or Google Sheets, or CSV text, into a table that stays readable on phones.
 
-:::info
-This widget is part of **Astroid 5**. It is not available in Astroid 4.
+:::warning[Astroid 5 only]
+This widget works only with **Astroid 5** or newer. If you use Astroid 4 or older, you will not find it in the Layout Builder.
 :::
 
 ![A table of plans with a highlighted column](/img/widgets/v5/table.png)

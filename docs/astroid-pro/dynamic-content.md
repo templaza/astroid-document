@@ -27,9 +27,13 @@ There are 3 main content sources available: Articles, Categories, and Users.
 * Order By: Choose an order option.
 * Direction: Choose descending or Ascending.
 
-## Joomla custom fields
+## Joomla custom fields (Astroid 5 only)
 
-In Astroid 5 the custom fields of Joomla are in the lists too: the fields of articles, of categories and of users. You can show them in a widget and use them in conditions. Only fields that the visitor is allowed to see are shown.
+:::warning[Astroid 5 only]
+Custom fields work only with **Astroid 5** or newer. In Astroid 4 the lists hold only the standard fields of articles, categories and users.
+:::
+
+The custom fields of Joomla are in the lists too: the fields of articles, of categories and of users. You can show them in a widget and use them in conditions. Only fields that the visitor is allowed to see are shown.
 
 ## Adding Conditions
 

@@ -1,13 +1,15 @@
 ---
 sidebar_position: 25
+sidebar_class_name: badge-astroid-5
+description: "Astroid 5 only. How to use the Steps widget."
 ---
 
 # Steps
 
 The **Steps** widget explains how something works in numbered steps, for example how an order or a project goes.
 
-:::info
-This widget is part of **Astroid 5**. It is not available in Astroid 4.
+:::warning[Astroid 5 only]
+This widget works only with **Astroid 5** or newer. If you use Astroid 4 or older, you will not find it in the Layout Builder.
 :::
 
 ![Three numbered steps in a row](/img/widgets/v5/steps.png)

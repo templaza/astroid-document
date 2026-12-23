@@ -7,7 +7,7 @@ sidebar_position: 29
 The **Finder** widget asks a few questions and suggests the product, service or plan that fits best.
 
 :::info
-This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md), from the first release after 1.3.1.
+This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md), from the first release after 1.3.1. It works with **Astroid 4 and Astroid 5**.
 :::
 
 ![The first question of a finder](/img/widgets/v5/finder.png)
@@ -43,4 +43,4 @@ Each answer gives one point to its results. A number after the name makes the an
 
 Each result has a **Title**, a **Text**, an **Image** and a button. The **Link** of the button can be a page, or the name of a [Popup](./popup.md) with a form, such as `#quote`.
 
-The answers stay in the browser of the visitor. In the front-end builder all questions and results are shown at once, so that you can see them while you edit.
+The answers stay in the browser of the visitor. In the front-end builder of Astroid 5 all questions and results are shown at once, so that you can see them while you edit.

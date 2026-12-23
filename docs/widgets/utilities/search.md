@@ -1,13 +1,15 @@
 ---
 sidebar_position: 24
+sidebar_class_name: badge-astroid-5
+description: "Astroid 5 only. How to use the Search widget."
 ---
 
 # Search
 
 The **Search** widget searches your site with Joomla Smart Search, from a field in the page or from an icon that opens a full-screen search.
 
-:::info
-This widget is part of **Astroid 5**. It is not available in Astroid 4.
+:::warning[Astroid 5 only]
+This widget works only with **Astroid 5** or newer. If you use Astroid 4 or older, you will not find it in the Layout Builder.
 :::
 
 ![A search field with a button](/img/widgets/v5/search.png)

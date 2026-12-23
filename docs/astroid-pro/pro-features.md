@@ -53,7 +53,7 @@ These settings are available on every section, row, column and widget.
 | **Dynamic Content** | **Advanced** tab | Fill a widget with data from articles and other sources. See [Dynamic Content](./dynamic-content.md). |
 | **Animation Loop**, **Stagger Time**, **Animation Element** | **Animation** tab → Animation (Basic) | Replay entrance effects, and animate the items inside a block one by one. See [Animation (Basic)](../layout-builder/animation/animation-basic.md). |
 | **Rotate**, **Scale**, **Skew**, **Filter** (blur, brightness, contrast, grayscale) | **Animation** tab → Transform (Advanced), inside each scene | More properties for scroll animations. Move, Opacity and all timeline and scroll settings are free. See [Transform (Advanced)](../layout-builder/animation/transform.md). |
-| **Animation Background** | **Animation** tab | Animated graphics behind a section: Waves, Physics, Hawking, Quantum and Heuristics. See [Animation Background](../layout-builder/animation/animation-background.md). |
+| **Animation Background** | **Animation** tab | Animated graphics behind a section: Waves, Meteors, Physics, Hawking, Quantum and Heuristics. Meteors comes with the first release after 1.3.2. See [Animation Background](../layout-builder/animation/animation-background.md). |
 
 ## Other Pro features
 

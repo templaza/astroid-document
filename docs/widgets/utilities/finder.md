@@ -7,7 +7,7 @@ sidebar_position: 29
 The **Finder** widget asks a few questions and suggests the product, service or plan that fits best.
 
 :::info
-This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md), from the first release after 1.3.2. It works with **Astroid 4 and Astroid 5**.
+This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md), since version 1.3.2. It works with **Astroid 4 and Astroid 5**.
 :::
 
 ![The first question of a finder](/img/widgets/v5/finder.png)

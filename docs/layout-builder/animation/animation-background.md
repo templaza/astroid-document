@@ -29,7 +29,7 @@ Choose the graphic in **Select an Animation Type**. The previews below use purpl
 | **Quantum** | ![Quantum](/img/layout-builder/animation/background-quantum.png) | First Color |
 | **Heuristics** | ![Heuristics](/img/layout-builder/animation/background-heuristics.png) | First Color |
 
-**Meteors** draws twinkling stars and shooting stars that cross the item from the upper right to the lower left. It comes with the first Astroid Pro release after 1.3.2.
+**Meteors** draws twinkling stars and shooting stars that cross the item from the upper right to the lower left. It is available since Astroid Pro 1.3.2.
 
 ## Settings
 

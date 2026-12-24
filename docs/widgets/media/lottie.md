@@ -7,7 +7,7 @@ sidebar_position: 15
 The **Lottie** widget plays a [Lottie](https://airbnb.io/lottie/) animation: small, sharp on every screen and made with tools such as Adobe After Effects.
 
 :::info
-This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md), from the first release after 1.3.2. It works with **Astroid 4 and Astroid 5**.
+This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md), since version 1.3.2. It works with **Astroid 4 and Astroid 5**.
 :::
 
 ## Add the widget

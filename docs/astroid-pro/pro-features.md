@@ -18,6 +18,8 @@ These widgets appear in **Template Options → Layout → Add Element** when Ast
 
 | Widget | Category in the element picker | What it does |
 | --- | --- | --- |
+| [Accordion Slider](../widgets/media/accordion-slider.md) | Media, Utility | Image panels side by side, one open with its details |
+| [Animated Heading](../widgets/typography/animated-heading.md) | Typography | A heading with words that change |
 | [Art Slider](../widgets/media/art-slider.md) | Media, Utility | Image slideshow with titles, descriptions, buttons and animation effects |
 | [Articles Listing](../widgets/joomla/article-listing.md) | Joomla | List of Joomla articles from chosen categories, with sorting and styling options |
 | [Before / After](../widgets/media/before-after.md) | Media | Two images compared with a handle |
@@ -35,6 +37,7 @@ These widgets appear in **Template Options → Layout → Add Element** when Ast
 | [Image Motion Cursor](../widgets/utilities/image-motion-cursor.md) | Utility | Images that move when the mouse hovers over them |
 | [Listing Pro](../widgets/utilities/listing-pro.md) | Utility | List of items with images, titles, descriptions and links |
 | [Lottie](../widgets/media/lottie.md) | Media | Lottie animations |
+| [Marquee](../widgets/utilities/marquee.md) | Media, Utility | A running line of texts, icons or logos |
 | [Popup](../widgets/utilities/popup.md) | Utility | A window that opens on a click, after a time, while scrolling or on leaving |
 | [Pricing Table](../widgets/utilities/pricing-table.md) | Utility | Bootstrap 5 pricing tables with featured-plan badges |
 | [Timeline](../widgets/utilities/vertical-timeline.md) | Utility | Timeline of events, achievements or company history |
@@ -42,7 +45,7 @@ These widgets appear in **Template Options → Layout → Add Element** when Ast
 | [UK Pricing Table](../widgets/uikit/uk-pricing-table.md) | UI Kit | UIkit pricing tables |
 | [UK Slider](../widgets/uikit/uislider.md) | UI Kit | Responsive UIkit slideshow with touch and swipe support |
 
-Before / After, Content Filter, Estimator, Events, Finder, Hotspot, Lottie and Popup are available since Astroid Pro 1.3.2. They work with Astroid 4 and Astroid 5, except for the filter buttons of Content Filter, which need Astroid 5.
+Accordion Slider, Animated Heading, Before / After, Content Filter, Estimator, Events, Finder, Hotspot, Lottie, Marquee and Popup are available since Astroid Pro 1.3.2. They work with Astroid 4 and Astroid 5, except for the filter buttons of Content Filter, which need Astroid 5.
 
 ## Pro features in the Layout Builder
 

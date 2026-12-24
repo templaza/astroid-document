@@ -1,118 +1,66 @@
 ---
-sidebar_position: 2
+sidebar_position: 4
 ---
 
 # Animated Heading
 
-*Available since Astroid Pro 1.3.2.*
+The **Animated Heading** widget shows a heading in which one part changes: "We build **websites**", then "**online stores**", then "**brands**".
 
-The **Animated Heading Widget** displays a heading in which one or more words rotate automatically. Use it to highlight several benefits, services or keywords inside a single sentence.  
-**Example:** _“We build **websites**”_, where the highlighted word changes to _online stores_, then _brands_, and so on.
+:::info
+This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md), since version 1.3.2. It works with **Astroid 4 and Astroid 5**.
+:::
 
----
+![A heading with a colored, underlined word that changes](/img/widgets/v5/animated-heading.png)
 
-## 🛠 How to Add an Animated Heading Widget
+## Add the widget
 
-1. Open the **Astroid Layout Builder** in your Joomla administrator panel.
-2. Find the section (like Header, Main, Sidebar, or Footer) where you want to add the heading.
-3. Click **Add Item** → choose **Animated Heading** (in the **Typography** group).
+1. Open **Template Options → Layout**.
+2. Click **Add Element** in the column where you want it.
+3. Choose **Animated Heading** in the **Typography** category.
 
-<!-- TODO: screenshot of the Add Item dialog with Animated Heading selected -->
+## Text
 
----
+| Setting | What it does |
+| --- | --- |
+| **Text Before** | Text before the animated words, which does not change. |
+| **Animated Words** | One word or phrase per line. They are shown one after another. |
+| **Text After** | Text after the animated words, which does not change. |
+| **Words on a New Line** | Starts the animated words on their own line. Useful when they are long. |
 
-## ⚙️ How to Configure It
+Animated words look like this:
 
-<!-- TODO: screenshot of the Animated Heading widget settings -->
+```text
+websites
+online stores
+brands
+```
 
-### 1. **Enter the Text**
+## Animation
 
-The heading is built from three parts: the text before, the rotating words and the text after.
+| Setting | Default | What it does |
+| --- | --- | --- |
+| **Effect** | Typewriter | **Typewriter**, **Slide Up**, **Fade** or **Blur**. |
+| **Word Duration** | 2500ms | How long each word stays on screen. |
+| **Typing Speed** | 70ms | Time to type one character. A higher number is slower. Only for **Typewriter**. |
+| **Show Cursor** | On | Only for **Typewriter**. |
+| **Animation Loop** | On | Starts again from the first word. When it is off, the animation stops on the last word. |
 
-- **Text before** – the text shown before the rotating word.  
-  _Example: “We build”_
-- **Rotating words** – the words that rotate. Enter **one word or phrase per line**.  
-  _Example:_
-  ```
-  websites
-  online stores
-  brands
-  ```
-- **Text after** – the text shown after the rotating word.  
-  _Example: “that grow.”_
-- **Put words on a new line** – turn this on to show the rotating words on their own line, below the text before.
+## Widget Styles
 
----
+Choose the **HTML Element** (`h2` by default), the **Font Styles** and the **Margin** of the heading. Use only one `h1` on a page.
 
-### 2. **Choose the Animation**
+## Animated Words Style
 
-- **Effect** – how the words change from one to the next:
-    - `typewriter` → the word is typed out letter by letter
-    - `slide` → the word slides in
-    - `fade` → the word fades in and out
-    - `blur` → the word blurs out and the next word comes into focus
-- **Delay** – the pause between one word and the next.
-- **Typing speed** – how fast the letters are typed. Available only with the **typewriter** effect.
-- **Cursor** – shows or hides the typing cursor. Available only with the **typewriter** effect.
-- **Loop** – turn this on to start again from the first word after the last one. If it is off, the animation does not repeat.
+| Setting | What it does |
+| --- | --- |
+| **Words Color** | One **Color**, or a **Gradient**. |
+| **Font Styles** | A font for the animated words only. |
+| **Highlight** | **None**, **Underline** or **Marker**. |
+| **Highlight Color** | Without a color, the primary color of your template is used. |
 
----
+## Good to know
 
-### 3. **Choose the Heading Level (HTML Element)**
-
-In the **HTML element** field, choose which HTML tag the heading will use:
-
-- `h1` → Largest (used for main headings)
-- `h2` to `h6` → Smaller headings
-- `div` → A regular block, not treated as a heading by search engines
-- `p` → A regular paragraph
-
-⚠️ _Recommendation: Use only one `h1` per page for SEO. Use `h2`, `h3`, etc., for subheadings._
-
----
-
-### 4. **Style the Text**
-
-- **Font styles** – set typography for the heading, such as font family, size, weight and spacing.
-- **Highlight** – emphasize the rotating words with an **underline** or a **marker** effect.
-- **Margin** – set the space around the heading.
-- **Words style** – set the style of the rotating words separately from the text before and after them.
-
----
-
-## ♿ Accessibility and SEO
-
-Screen readers and search engines do not read the animation. They receive a **plain sentence that contains the first word** of your list.
-
-_Example: with “We build”, the words `websites`, `online stores`, `brands`, and “that grow.”, they read “We build websites that grow.”_
-
-Because of this, put the most important word **first** in the **Rotating words** list.
-
----
-
-## ✅ Tips for Better Use
-
-- Put the most important word first in the list, because it is the one search engines and screen readers get.
-- Keep the words short and similar in length so the heading does not jump around.
-- Use **Put words on a new line** if the rotating words are long.
-- Use **h1** for your main page heading only.
-
----
-
-## 📷 Example Setup
-
-Let’s say you want this heading:
-
-> **We build** _websites_ / _online stores_ / _brands_ **that grow.**
-
-### Setup:
-
-| Setting                    | Value                                   |
-|----------------------------|-----------------------------------------|
-| **Text before**            | We build                                |
-| **Rotating words**         | websites, online stores, brands (one per line) |
-| **Text after**             | that grow.                              |
-| **Put words on a new line**| OFF                                     |
-| **Effect**                 | typewriter                              |
-| **Loop**                   | ON                                      |
-| **HTML element**           | `h2`                                    |
+- Screen readers and search engines get one plain sentence with the **first** word, for example "We build websites". Put the most important word first.
+- An animated phrase never breaks over two lines. Keep the phrases short, so that they fit on a phone.
+- The animation starts when the heading comes into view.
+- Visitors who ask their device for less motion see the first word, without animation.

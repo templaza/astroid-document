@@ -48,6 +48,15 @@ If you choose `CSS`:
 - **Use case**: Add external CSS files (e.g., Bootstrap or other stylesheets) via URL.
 - **Format**: One entry per URL (e.g., `https://cdn.example.com/style.css`).
 
+:::warning[Behavior change in 1.3.2]
+Starting with **Astroid Pro 1.3.2**, the CSS of a CodePen widget is handled differently:
+
+- **Added once.** The CSS is added to the page only once, even if the page contains several CodePen widgets. Previously it could be added to the page twice.
+- **Added exactly as typed.** The CSS is output exactly as you entered it. SCSS syntax, such as a top-level `&:hover`, is **no longer processed**.
+
+**What you should do:** Check your existing CodePen widgets that use SCSS in `Custom CSS` and rewrite them as plain CSS. For example, replace a top-level `&:hover` rule with a full selector such as `.my-element:hover`.
+:::
+
 ---
 
 ### 💻 JavaScript Section

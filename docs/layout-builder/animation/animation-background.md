@@ -29,7 +29,17 @@ Choose the graphic in **Select an Animation Type**. The previews below use purpl
 | **Quantum** | ![Quantum](/img/layout-builder/animation/background-quantum.png) | First Color |
 | **Heuristics** | ![Heuristics](/img/layout-builder/animation/background-heuristics.png) | First Color |
 
-**Meteors** draws twinkling stars and shooting stars that cross the item from the upper right to the lower left. It is available since Astroid Pro 1.3.2.
+### Meteors
+
+**Meteors** draws twinkling stars and shooting stars behind a section, row, column or widget. The shooting stars cross the item from the upper right to the lower left. You can set your own colors for the stars, the meteor tails and the meteor heads (see [Settings](#settings)).
+
+The animation pauses while the item is off screen. Visitors who have turned on reduced motion on their device see a still sky instead of the animation.
+
+:::note
+**Meteors** is available in Astroid Pro 1.3.2 and later.
+:::
+
+<!-- TODO: screenshot of Meteors behind a section with custom colors -->
 
 ## Settings
 

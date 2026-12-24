@@ -1,109 +1,63 @@
 ---
-sidebar_position: 11
+sidebar_position: 32
 ---
 
 # Marquee
 
-The **Marquee Widget** in Astroid displays a running line of texts, icons or logos. It is useful for announcements, partner and client logos, or a scrolling strip of short highlights.
+The **Marquee** widget shows an endless running line of texts, icons or logos. Use it for the logos of your clients, an announcement or a few short highlights.
 
-:::info[Pro Feature]
-This widget is available in the **Astroid Pro** version only. If you are using the free version, consider [upgrading to access this feature](https://astroidframe.work/pricing).
+:::info
+This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md), since version 1.3.2. It works with **Astroid 4 and Astroid 5**.
 :::
 
-:::note
-**Available since Astroid Pro 1.3.2.**
-:::
+![A running line of texts with icons, faded out at both edges](/img/widgets/v5/marquee.png)
 
----
+## Add the widget
 
-## ➕ How to Add the Marquee Widget
+1. Open **Template Options → Layout**.
+2. Click **Add Element** in the column where you want it.
+3. Choose **Marquee** in the **Media** or **Utility** category.
 
-### 📍 Step 1: Open the Layout Builder
+## Items
 
-1. Go to your Joomla **Administrator Panel**
-2. Navigate to: `System` → `Site Template Styles` → Click on your **Astroid template**
-3. Click the **“Template Options”** button
-4. Open the **Layout** tab
-5. Launch the **Layout Builder**
+| Setting | What it does |
+| --- | --- |
+| **Text** | The text of the item. With an image, the text is not shown: it becomes the description of the image for screen readers. |
+| **Media Type** | **None**, **Icon** or **Image**. An icon is shown before the text. |
+| **Icon**, **Select Image** | The icon or the image, for example a logo. |
+| **Link**, **Open in New Tab** | Optional. |
 
----
+A few items are enough. The widget repeats them to fill the line.
 
-### 🧱 Step 2: Add the Widget
-1. Open the **Astroid Layout Builder**.
-2. Add a new **Widget** to your desired section.
-3. Select **Marquee Widget** from the widget list.
+## Motion
 
-![add-element.jpeg](../../../static/img/widgets/add-element.jpeg)
+| Setting | Default | What it does |
+| --- | --- | --- |
+| **Loop Duration** | 40s | Time for all items to pass once. A higher number is slower. |
+| **Direction** | Left | **Left** or **Right**. |
+| **Pause on Hover** | On | Also pauses while a link in the line has the keyboard focus. |
+| **Fade Edges** | On | Fades the items out at the left and right edges. |
+| **Rotate** | 0deg | Tilts the whole line, for a ribbon look. |
 
-<!-- TODO: screenshot of the Marquee Widget in the widget list -->
+## Item Style
 
----
+| Setting | Default | What it does |
+| --- | --- | --- |
+| **Gap** | 48px | Space between the items. |
+| **Separator Icon** | | Optional icon between the items. |
+| **Font Styles**, **Color** | | |
+| **Color Hover** | | For items with a link. |
+| **Icon size** | 24px | |
+| **Image Height** | 40px | All images get this height, so that logos line up. |
+| **Grayscale Images** | Off | Shows images in gray, and in color when the mouse is over them. |
 
-## ➕ How to Add Items
+## Example: a line with logos
 
-The content of the marquee is built from **items**. Each item is one entry in the running line: a text, an icon or a logo.
+1. Add one item for each logo. Set **Media Type** to **Image** and choose the logo.
+2. Write the name of the client in **Text**.
+3. Turn on **Grayscale Images** and set the **Image Height**.
 
-1. Open the **General Settings** tab of the Marquee Widget.
-2. In the items list, click the button to add a new item.
-3. Fill in the item settings (see [Item Settings](#-item-settings) below).
-4. Repeat for every text, icon or logo you want to show in the line.
-5. Save the widget and check the result on the front end.
+## Good to know
 
-<!-- TODO: screenshot of the Marquee Widget items list -->
-
----
-
-## ⚙️ Main Configuration Settings
-
-<!-- TODO: screenshot of the Marquee Widget settings -->
-
-### 🗂 General Settings
-
-#### ↔️ Item Gap
-- **Description**: Sets the space between the items in the running line.
-
-<!-- TODO: confirm the exact range, unit and default of the gap option, and whether speed, direction and pause on hover options exist, from marquee.xml. Document them here only if they are present in the XML. -->
-
----
-
-### 🔗 Item Settings
-
-Each item in the marquee has its own settings.
-
-#### 🧩 Item Content
-- **Description**: The content of the item. A marquee can show texts, icons or logos.
-
-#### 🔗 Link
-- **Description**: Optional link for the item. When a link is set, the item opens that address when a visitor clicks it.
-
-#### 🪟 Open in new tab
-- **Description**: When enabled, the item's link opens in a new browser tab instead of the current one.
-
-<!-- TODO: list the remaining item fields (labels and options) exactly as defined in marquee_item.xml. -->
-
----
-
-## 🧪 Usage Example: Client Logo Strip
-
-This example builds a running line of client logos where each logo links to the client's website.
-
-1. Add a **Marquee Widget** to a section, for example just above the footer.
-2. Add one item for each client logo.
-3. For each item, set the **Link** to the client's website and enable **Open in new tab**, so visitors stay on your site.
-4. Adjust **Item Gap** until the logos have comfortable spacing.
-5. Save and review the section on the front end.
-
----
-
-## ✅ Final Notes
-
-The Marquee Widget is a compact way to show many short items in a small area. Because the line keeps moving, keep the text of each item short so it stays readable.
-
----
-
-### 💡 Tips
-
-- Use logos of a similar height so the line looks even.
-- Keep texts short; long sentences are hard to read while they move.
-- Enable **Open in new tab** for links that lead to external websites.
-- After updating to Astroid Pro 1.3.2, click **Clear Cache** in Template Options so the new styles are compiled.
+- Leave **Pause on Hover** on when the items have links, so that they are easy to click.
+- Visitors who ask their device for less motion see all items standing still, on more than one line if needed.

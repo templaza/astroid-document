@@ -45,6 +45,32 @@ Starting with Astroid Framework 3.6.3:
 If your site relied on the previous forced Line Height values, set the Line Height explicitly in the relevant typography option after updating.
 :::
 
+## Google Fonts Loading
+
+:::note Available since 4.0.1
+The **Google Fonts Loading** option was added in Astroid Framework 4.0.1.
+:::
+
+By default, the Google Fonts you select in the Astroid typography options are loaded from Google, so your visitors' browsers connect to Google to get them. The **Google Fonts Loading** option of the **System - Astroid** plugin lets you serve these fonts from your own server instead.
+
+When the option is enabled, Astroid downloads the Google Fonts you picked in Astroid once and serves them from your site. Visitors' browsers do not contact Google for these fonts.
+
+### How to enable it
+
+1. Log in to your Joomla Administrator Panel and open the plugin manager.
+2. Find and open the **System - Astroid** plugin.
+3. Find the **Google Fonts Loading** option and set it so that fonts are served from your own server.
+<!-- TODO: screenshot -->
+4. Save the plugin.
+
+:::info Default behavior
+The default remains **Google**. Nothing changes on your site until you turn the option on.
+:::
+
+:::note Fonts that are still loaded from Google
+The option applies to the Google Fonts selected in Astroid. Google Fonts that you added by hand in custom code, or that are loaded by other extensions, still come from Google.
+:::
+
 ## How to use local font
 
 Astroid framework supports not only Google fonts but local fonts also. In particular, it's ready for some font formats including "otf", "ttf" and "woff".

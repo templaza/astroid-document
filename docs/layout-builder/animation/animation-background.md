@@ -23,10 +23,13 @@ Choose the graphic in **Select an Animation Type**. The previews below use purpl
 | Type | Preview | Colors used |
 | --- | --- | --- |
 | **Waves** | ![Waves](/img/layout-builder/animation/background-waves.png) | First, Second and Third Color. Fills the whole item. |
+| **Meteors** | ![Meteors](/img/layout-builder/animation/background-meteors.png) | First Color for the stars, Second Color for the meteor tails and Third Color for the meteor heads (white in the preview). Fills the whole item. |
 | **Physics** | ![Physics](/img/layout-builder/animation/background-physics.png) | First Color |
 | **Hawking** | ![Hawking](/img/layout-builder/animation/background-hawking.png) | First and Second Color |
 | **Quantum** | ![Quantum](/img/layout-builder/animation/background-quantum.png) | First Color |
 | **Heuristics** | ![Heuristics](/img/layout-builder/animation/background-heuristics.png) | First Color |
+
+**Meteors** draws twinkling stars and shooting stars that cross the item from the upper right to the lower left. It is available since Astroid Pro 1.3.2.
 
 ## Settings
 
@@ -34,21 +37,27 @@ The settings shown depend on the type.
 
 | Setting | Types | Description |
 | --- | --- | --- |
-| **Width**, **Height** | all except Waves | Size of the animation area, per device, in `px`, `vh`, `vw` or `%`. Empty means the full width and height of the item. |
-| **First Color** | all | Main color of the animation. |
-| **Second Color** | Hawking, Waves | Second color. |
-| **Third Color** | Waves | Third wave color. |
-| **Select a Background Position** | all except Waves | Where the animation area sits inside the item: left, center or right, combined with top, center or bottom. **Inherit** centers it. |
+| **Width**, **Height** | all except Waves and Meteors | Size of the animation area, per device, in `px`, `vh`, `vw` or `%`. Empty means the full width and height of the item. |
+| **First Color** | all | Main color of the animation. With Meteors, the color of the stars. |
+| **Second Color** | Hawking, Waves, Meteors | Second color. With Meteors, the color of the meteor tails. |
+| **Third Color** | Waves, Meteors | Third wave color. With Meteors, the color of the meteor heads. |
+| **Select a Background Position** | all except Waves and Meteors | Where the animation area sits inside the item: left, center or right, combined with top, center or bottom. **Inherit** centers it. |
 
 Each color has a **Light** and a **Dark** value when the template's color mode is enabled, so the background can match both modes.
+
+If you leave the colors of **Meteors** empty, the stars and meteors are violet in light mode, and pale violet with white heads in dark mode.
 
 With **Waves**, only the three colors are shown:
 
 ![Waves settings](/img/layout-builder/animation/animation-background-waves-settings.png)
+
+**Meteors** shows the same three colors.
 
 ## Tips
 
 - If the animation area is bigger than the section, it is cut off at the section's edges. Give the section enough height (with padding or content) or reduce **Width** and **Height**.
 - Use colors with some transparency, or a dark section background, so text stays readable.
 - If a Waves background does not fill the section after you install Astroid Pro, click **Clear Cache** in Template Options so the template CSS is compiled again.
+- If **Meteors** is hard to see in light mode after you update Astroid Pro, click **Clear Cache** too. Until the template CSS is compiled again, empty colors use the dark mode defaults.
+- **Meteors** pauses while the item is off screen. Visitors who have turned on reduced motion on their device see a still sky instead of the animation.
 - Use one animated background per page. Several running at once cost performance on mobile devices.

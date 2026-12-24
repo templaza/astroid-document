@@ -90,3 +90,16 @@
 .footer__links {
   margin-bottom: var(--ifm-footer-padding-vertical);
 }
+
+/* Pages about something that only works with Astroid 5: sidebar_class_name: badge-astroid-5 */
+.badge-astroid-5 > .menu__link::after {
+  content: "v5";
+  margin-left: auto;
+  padding: 0 0.45rem;
+  border-radius: 1rem;
+  background: #6d28d9;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1.5;
+}

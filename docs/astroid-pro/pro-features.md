@@ -20,19 +20,29 @@ These widgets appear in **Template Options → Layout → Add Element** when Ast
 | --- | --- | --- |
 | [Art Slider](../widgets/media/art-slider.md) | Media, Utility | Image slideshow with titles, descriptions, buttons and animation effects |
 | [Articles Listing](../widgets/joomla/article-listing.md) | Joomla | List of Joomla articles from chosen categories, with sorting and styling options |
+| [Before / After](../widgets/media/before-after.md) | Media | Two images compared with a handle |
 | [Circle Text](../widgets/typography/circle-text.md) | Typography | Rotating circular text combined with an icon |
 | [CodePen](../widgets/advanced/codepen.md) | Advanced, Utility | Your own HTML, CSS and JavaScript, edited like on CodePen |
+| [Content Filter](../widgets/utilities/content-filter.md) | Utility | Buttons and a search field that filter an Articles or Grid widget |
 | [Countdown](../widgets/utilities/countdown.md) | Utility | Countdown to a date |
+| [Estimator](../widgets/utilities/estimator.md) | Utility | Price, saving or time worked out from a few questions |
+| [Events](../widgets/utilities/events.md) | Utility | Dates with places left and a booking button |
+| [Finder](../widgets/utilities/finder.md) | Utility | A few questions that lead to the best product or service |
 | [Flex Gallery](../widgets/media/flex-gallery.md) | Media, Utility | Responsive image grid with five grid styles and masonry layouts |
 | [Horizontal Timeline](../widgets/utilities/horizontal-timeline.md) | Utility | Milestones on a horizontal line with a carousel |
+| [Hotspot](../widgets/media/hotspot.md) | Media | Markers on an image that open a card |
 | [Hover Motion Gallery](../widgets/media/hover-motion-gallery.md) | Media | Image gallery with hover effects |
 | [Image Motion Cursor](../widgets/utilities/image-motion-cursor.md) | Utility | Images that move when the mouse hovers over them |
 | [Listing Pro](../widgets/utilities/listing-pro.md) | Utility | List of items with images, titles, descriptions and links |
+| [Lottie](../widgets/media/lottie.md) | Media | Lottie animations |
+| [Popup](../widgets/utilities/popup.md) | Utility | A window that opens on a click, after a time, while scrolling or on leaving |
 | [Pricing Table](../widgets/utilities/pricing-table.md) | Utility | Bootstrap 5 pricing tables with featured-plan badges |
 | [Timeline](../widgets/utilities/vertical-timeline.md) | Utility | Timeline of events, achievements or company history |
 | [UK Gallery](../widgets/media/gallery.md) | UI Kit | UIkit image gallery with columns, masonry and lightbox |
 | [UK Pricing Table](../widgets/uikit/uk-pricing-table.md) | UI Kit | UIkit pricing tables |
 | [UK Slider](../widgets/uikit/uislider.md) | UI Kit | Responsive UIkit slideshow with touch and swipe support |
+
+Before / After, Content Filter, Estimator, Events, Finder, Hotspot, Lottie and Popup are available since Astroid Pro 1.3.2. They work with Astroid 4 and Astroid 5, except for the filter buttons of Content Filter, which need Astroid 5.
 
 ## Pro features in the Layout Builder
 
@@ -43,7 +53,7 @@ These settings are available on every section, row, column and widget.
 | **Dynamic Content** | **Advanced** tab | Fill a widget with data from articles and other sources. See [Dynamic Content](./dynamic-content.md). |
 | **Animation Loop**, **Stagger Time**, **Animation Element** | **Animation** tab → Animation (Basic) | Replay entrance effects, and animate the items inside a block one by one. See [Animation (Basic)](../layout-builder/animation/animation-basic.md). |
 | **Rotate**, **Scale**, **Skew**, **Filter** (blur, brightness, contrast, grayscale) | **Animation** tab → Transform (Advanced), inside each scene | More properties for scroll animations. Move, Opacity and all timeline and scroll settings are free. See [Transform (Advanced)](../layout-builder/animation/transform.md). |
-| **Animation Background** | **Animation** tab | Animated graphics behind a section: Waves, Physics, Hawking, Quantum and Heuristics. See [Animation Background](../layout-builder/animation/animation-background.md). |
+| **Animation Background** | **Animation** tab | Animated graphics behind a section: Waves, Meteors, Physics, Hawking, Quantum and Heuristics. Meteors is available since Astroid Pro 1.3.2. See [Animation Background](../layout-builder/animation/animation-background.md). |
 
 ## Other Pro features
 

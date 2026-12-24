@@ -25,3 +25,21 @@ Astroid Framework provides a powerful Mega Menu feature that allows you to creat
 Go to the frontend of your website to see the Mega Menu in action. You can hover over the menu item to reveal the Mega Menu with multiple columns and content.
 
 ![mega-menu.jpg](../../static/img/menu-settings/mega-menu.jpg)
+
+## Dropdown Alignment
+
+*Available since 4.0.1.*
+
+The alignment of a menu item's dropdown is set in the menu item form. A menu item that has no saved Astroid options opens its dropdown aligned to the left, which is the same alignment the menu item form shows.
+
+<!-- TODO: screenshot -->
+
+:::note Upgrading from Astroid 4.0.0
+In Astroid 4.0.0, a menu item without saved Astroid options could open its dropdown aligned to the right, even though the form showed left. Since 4.0.1, the dropdown follows the form and opens aligned to the left.
+
+If a dropdown moved from right to left after you updated and you want it on the right, do the following:
+
+1. Go to `Menus` → `Manage` and open the menu item.
+2. Set the alignment to **Right**.
+3. Save the menu item.
+:::

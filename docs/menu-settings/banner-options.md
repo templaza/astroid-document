@@ -18,6 +18,9 @@ The Banner is a prominent section at the top of your page, ideal for highlightin
 
 **📌 Title:**
 - Enter your main headline (e.g., “Welcome to Our Website”)
+- HTML in the title still works. The title follows the text filter of your user group, in the same way as the text of an article (available since 4.0.2):
+    - Users whose group has **no filtering** (unfiltered HTML) can save any markup
+    - All other users can only save the markup that their text filter allows. Any other markup is removed when the menu item is saved
 
 **📝 Subtitle:**
 - Enter a short description under the title
@@ -27,6 +30,10 @@ The Banner is a prominent section at the top of your page, ideal for highlightin
 
 **🎨 Text Color:**
 - Choose separate colors for title and subtitle text
+
+:::tip Review Banner Titles saved before 4.0.2
+Before Astroid 4.0.2, the Banner Title was not subject to the text filter of the user group. If you do not trust every user who can edit menu items, review the Banner Titles that were saved before the update.
+:::
 
 ## 3. Background Color & Image
 
@@ -73,11 +80,16 @@ Each button allows:
 - **All pages**
 - **Only current page**
 
+## Security Notes
+
+As of Astroid 4.0.2, the other banner options and the Astroid options of a menu item are escaped or validated. Values that are not valid for an option may not be saved or displayed as entered.
+
 ## Tips for Best Results
 
 - Use a semi-transparent overlay to make text more readable over background images
 - Ideal height: 300px to 600px
 - Don’t overcrowd with too many buttons — 1–2 is plenty
+- If you do not trust every user who can edit menu items, review the Banner Titles that were saved before Astroid 4.0.2
 
 ## Conclusion
 

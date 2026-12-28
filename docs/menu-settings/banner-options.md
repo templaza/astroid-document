@@ -18,15 +18,29 @@ The Banner is a prominent section at the top of your page, ideal for highlightin
 
 **📌 Title:**
 - Enter your main headline (e.g., “Welcome to Our Website”)
+- HTML is allowed in the title. Since Astroid 4.0.2, the title follows the **text filter of your user group**, in the same way as the text of an article. Users whose group has no unfiltered HTML can only save the HTML that their text filter permits; anything else is removed when the menu item is saved.
+
+:::note Available since 4.0.2
+If you do not fully trust every user who can edit menu items, review the Banner Titles that were saved before updating to Astroid 4.0.2. Titles saved with an earlier version were not filtered by the text filter of the user group.
+:::
 
 **📝 Subtitle:**
 - Enter a short description under the title
 
 **🔤 Title Tag (HTML):**
-- Choose a heading tag for the title: h1–h6 (h1 is largest)
+- Choose the HTML tag used for the title. Accepted values are `h1`–`h6`, `p`, `div` and `span` (`h1` is the largest heading)
+- Any other value is ignored and the default `h3` is used
+
+**🔤 Subtitle Tag (HTML):**
+- Choose the HTML tag used for the subtitle. Accepted values are `h1`–`h6`, `p`, `div` and `span`
+- Any other value is ignored and the default `p` is used
 
 **🎨 Text Color:**
 - Choose separate colors for title and subtitle text
+
+:::info
+Since Astroid 4.0.2, the other banner options (for example the custom CSS class, colors and overlay color) are escaped when the banner is displayed. Enter plain values in these fields; special characters are output as text and not interpreted as HTML.
+:::
 
 ## 3. Background Color & Image
 

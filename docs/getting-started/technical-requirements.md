@@ -13,7 +13,9 @@ If your site uses Joomla 4, stay on Astroid 4 until you have updated Joomla. See
 :::
 
 :::info[PHP 8.5]
-Astroid Framework 3.6.3, 4.0.0 and 4.0.1 are compatible with PHP 8.5. Use Joomla 5.4 or newer with PHP 8.5: Joomla 4.4 itself triggers many PHP deprecation notices on this version, and its administrator can fail to load when error display is turned on.
+Astroid Framework 4.0.2 works with Joomla 4.4, 5 and 6 on PHP 8.2 to 8.5. For PHP 8.5, use Joomla 5.4 or newer.
+
+Astroid Framework 3.6.3, 4.0.0, 4.0.1 and 4.0.2 are compatible with PHP 8.5. Use Joomla 5.4 or newer with PHP 8.5: Joomla 4.4 itself triggers many PHP deprecation notices on this version, and its administrator can fail to load when error display is turned on.
 :::
 
 ## PHP Specifications:

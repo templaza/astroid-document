@@ -96,6 +96,23 @@ Available since 3.6.2: in earlier versions, `xl` and `xxl` stayed at 3 columns e
 - You can add custom **CSS classes**
 - Control spacing using **padding/margin** settings
 
+### 🔒 Article Visibility
+
+The Article Widget follows the same visibility rules as Joomla. An article is shown only if both of these conditions are met:
+
+- The visitor's access level allows the **article**.
+- The visitor's access level also allows the **category** of the article.
+
+Articles that belong to an **unpublished category** are not shown in the widget.
+
+:::note
+Available since 4.0.2: in earlier versions, the widget did not check the access level of the category and could show articles from unpublished categories. Since 4.0.2, both checks apply.
+:::
+
+:::tip
+If articles disappear from the widget after updating to 4.0.2, check the **Access** level and the **Status** (Published) of their category. See the [FAQ](#-6-frequently-asked-questions-faq) below.
+:::
+
 ---
 
 ## 👁️ 4. Preview and Save
@@ -116,7 +133,10 @@ Available since 3.6.2: in earlier versions, `xl` and `xxl` stayed at 3 columns e
 ## ❓ 6. Frequently Asked Questions (FAQ)
 
 **❓ My article is not showing up on the page**  
-👉 Make sure the article is **Published** and has **Public access**
+👉 Make sure the article is **Published** and has **Public access**. The category of the article must also be published and accessible to the visitor (see [Article Visibility](#-article-visibility)).
+
+**❓ My articles disappeared from the widget after updating to 4.0.2**  
+👉 Since 4.0.2, the widget shows an article only if the visitor's access level also allows its category, and it no longer shows articles from unpublished categories. In Joomla, go to `Content` → `Categories` and check the **Access** level and the **Status** (Published) of the category of the missing articles.
 
 **❓ Can I select multiple categories at once?**  
 👉 Yes! Hold `Ctrl` (Windows) or `Cmd` (Mac) to select multiple categories in the widget settings

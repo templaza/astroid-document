@@ -27,6 +27,12 @@ There are 3 main content sources available: Articles, Categories, and Users.
 * Order By: Choose an order option.
 * Direction: Choose descending or Ascending.
 
+:::note[Category access (available since 4.0.2)]
+Since Astroid 4.0.2, the Dynamic Content widget respects category access. An article is only shown to visitors who may also access the category of that article, like in Joomla.
+
+If content is no longer displayed after updating to 4.0.2, check the access level of the category of the missing articles.
+:::
+
 ## Joomla custom fields (Astroid 5 only)
 
 :::warning[Astroid 5 only]

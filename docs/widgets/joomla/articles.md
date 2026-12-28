@@ -53,6 +53,19 @@ Once added, you’ll see multiple configuration options:
 
 ![article-widget-general.jpg](../../../static/img/widgets/article-widget-general.jpg)
 
+#### Article visibility
+
+The widget follows the same visibility rules as Joomla:
+
+- An article is shown only to visitors who are also allowed to access the **category** of that article (the **Access** level of the category).
+- Articles that belong to a category that is **not published** are not shown.
+
+This means a visitor may not see an article in the widget even though the article itself is published, if the access level of its category does not include that visitor.
+
+:::note
+Available since 4.0.2: in earlier versions, the widget did not check the access level or the status of the category of an article. Since 4.0.2, articles of categories that the visitor cannot access, or that are not published, are no longer shown.
+:::
+
 ### 📑 Grid Settings
 
 - **Columns**: Set how many columns to display articles in (e.g., 1, 2, 3). Columns can be set separately for each responsive breakpoint: extra small (`xs`), small (`sm`), medium (`md`), large (`lg`), extra large (`xl`) and extra extra large (`xxl`).
@@ -120,3 +133,6 @@ Available since 3.6.2: in earlier versions, `xl` and `xxl` stayed at 3 columns e
 
 **❓ Can I select multiple categories at once?**  
 👉 Yes! Hold `Ctrl` (Windows) or `Cmd` (Mac) to select multiple categories in the widget settings
+
+**❓ Articles disappeared from the widget after updating to 4.0.2**  
+👉 Check the **access level** and the **status** of the category of each missing article. Since 4.0.2, the widget shows an article only to visitors who can access its category, and it hides articles of categories that are not published. Publish the category, or adjust its access level, so that it includes the visitors who should see the articles.

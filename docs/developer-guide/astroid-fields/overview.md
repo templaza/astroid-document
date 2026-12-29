@@ -110,7 +110,7 @@ What we observed:
 | --- | --- |
 | `label` | Bold label above the field |
 | `description` | Small help text under the field |
-| `hint` | Placeholder inside text inputs (`astroidtext`, `astroidtextarea`, `astroidmultiselect`) |
+| `hint` | Placeholder inside text inputs (`astroidtext`, `astroidlink`, `astroidtextarea`, `astroidmultiselect`) |
 | `default` | Value used when the widget is added, and in the dialog for settings that were never saved |
 
 `label`, `description`, `title` and option texts accept **language strings** (for example `ASTROID_WIDGET_LINK_LABEL`), which are translated with Joomla's `Text::_()`. Plain text works too.
@@ -167,7 +167,7 @@ Many fields save **JSON strings**, not arrays. Decode them before use. The detai
 
 | Field | Saved value | Read it with |
 | --- | --- | --- |
-| `astroidtext`, `astroidtextarea`, `astroideditor`, `astroidlist`, `astroidradio`, `astroidhidden`, `astroidmodulesposition`, `astroidmodulesstyle`, `astroidanimations`, `astroidsql`, `astroidcalendar` | string | `$params->get('name', '')` |
+| `astroidtext`, `astroidlink`, `astroidtextarea`, `astroideditor`, `astroidlist`, `astroidradio`, `astroidhidden`, `astroidmodulesposition`, `astroidmodulesstyle`, `astroidanimations`, `astroidsql`, `astroidcalendar` | string | `$params->get('name', '')` |
 | `astroidradio` with `astroid-switch` | `0` / `1` (string or integer) | `(int) $params->get('name', 0)` |
 | `astroidrange` | number, or JSON string when `responsive="true"` | see [Number & Date Fields](./number-and-date-fields.md) |
 | `astroidmoduleslist` | module id (integer) | `(int) $params->get('name', 0)` |

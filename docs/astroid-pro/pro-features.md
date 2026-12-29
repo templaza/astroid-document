@@ -40,12 +40,13 @@ These widgets appear in **Template Options → Layout → Add Element** when Ast
 | [Marquee](../widgets/utilities/marquee.md) | Media, Utility | A running line of texts, icons or logos |
 | [Popup](../widgets/utilities/popup.md) | Utility | A window that opens on a click, after a time, while scrolling or on leaving |
 | [Pricing Table](../widgets/utilities/pricing-table.md) | Utility | Bootstrap 5 pricing tables with featured-plan badges |
+| [Stage Slider](../widgets/media/stage-slider.md) | Media, Utility | A hero of photo panels, one open with its text, the others as tall tabs |
 | [Timeline](../widgets/utilities/vertical-timeline.md) | Utility | Timeline of events, achievements or company history |
 | [UK Gallery](../widgets/media/gallery.md) | UI Kit | UIkit image gallery with columns, masonry and lightbox |
 | [UK Pricing Table](../widgets/uikit/uk-pricing-table.md) | UI Kit | UIkit pricing tables |
 | [UK Slider](../widgets/uikit/uislider.md) | UI Kit | Responsive UIkit slideshow with touch and swipe support |
 
-Accordion Slider, Animated Heading, Before / After, Content Filter, Estimator, Events, Finder, Hotspot, Lottie, Marquee and Popup are available since Astroid Pro 1.3.2. They work with Astroid 4 and Astroid 5, except for the filter buttons of Content Filter, which need Astroid 5.
+Accordion Slider, Animated Heading, Before / After, Content Filter, Estimator, Events, Finder, Hotspot, Lottie, Marquee and Popup are available since Astroid Pro 1.3.2. They work with Astroid 4 and Astroid 5, except for the filter buttons of Content Filter, which need Astroid 5. Stage Slider is available since Astroid Pro 1.3.3.
 
 ## Pro features in the Layout Builder
 

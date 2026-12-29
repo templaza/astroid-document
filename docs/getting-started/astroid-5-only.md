@@ -33,6 +33,7 @@ To see which version you have, open **Template Options**. The version number is 
 | OpenStreetMap in the [Map](../widgets/utilities/map.md) widget | No, Google Maps only | Yes |
 | Joomla custom fields in [Dynamic Content](../astroid-pro/dynamic-content.md) (Pro) | No | Yes |
 | [Content Filter](../widgets/utilities/content-filter.md) (Pro) | Search field only | Buttons and search field |
+| Picking a link from a list of menu items, articles and categories ([astroidlink](../developer-guide/astroid-fields/text-and-choice-fields.md#astroidlink) field) | No, you type the address | Yes |
 
 The other new widgets of Astroid Pro (Popup, Estimator, Finder, Events, Hotspot, Before / After and Lottie) work with both versions.
 

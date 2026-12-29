@@ -4,7 +4,7 @@ sidebar_position: 2
 
 # Text & Choice Fields
 
-Fields for text input and for choosing one or more options: `astroidtext`, `astroidtextarea`, `astroideditor`, `astroidlist`, `astroidradio` and `astroidmultiselect`.
+Fields for text input and for choosing one or more options: `astroidtext`, `astroidlink`, `astroidtextarea`, `astroideditor`, `astroidlist`, `astroidradio` and `astroidmultiselect`.
 
 All examples assume the fieldset has `addfieldprefix="Astroid\Field"`. See [How Widget Forms Work](./overview.md) for the attributes every field shares (`name`, `label`, `description`, `default`, `astroidgroup`, `ngShow`).
 
@@ -29,6 +29,91 @@ A one line text input.
 $heading = $params->get('heading', '');
 echo '<h3>' . htmlspecialchars($heading) . '</h3>';
 ```
+
+## astroidlink
+
+A link. You type an address, or you click **Select** and pick a page of the site from a list. The list has a tab for each kind of page: **Menu item**, **Article** and **Category**. You can search by title.
+
+:::warning[Astroid 5 only]
+This field works only with **Astroid 5** or newer. Astroid 4 does not know the type, so use it only in a template or plugin that requires Astroid 5.
+:::
+
+![astroidlink](/img/developer-guide/astroid-fields/astroidlink.png)
+
+![astroidlink with the list of pages open](/img/developer-guide/astroid-fields/astroidlink-open.png)
+
+```xml
+<field type="astroidlink" name="link" label="Link" dynamic="true"/>
+<field type="astroidlink" name="more_link" label="Read more link" sources="menu,article"/>
+```
+
+| Attribute | Description |
+| --- | --- |
+| `hint` | Placeholder text shown while the input is empty. |
+| `sources` | The tabs of the list, separated by commas: `menu`, `article`, `category`. Without it, all tabs are shown. |
+| `dynamic="true"` | Lets the value come from Dynamic Content (Astroid Pro only). |
+
+**Saved value:** a string, the same as `astroidtext`. A typed address is saved as it is. A picked page is saved as its Joomla address without SEF:
+
+| Picked | Saved value |
+| --- | --- |
+| Menu item | `index.php?Itemid=109` |
+| Article | `index.php?option=com_content&view=article&id=2&catid=10` |
+| Category | `index.php?option=com_content&view=category&id=10` |
+
+Under the input, Astroid shows the title of the page that a saved address opens.
+
+Print the value in an `href`. Joomla's **System - SEF** plugin turns `index.php?…` into the real address of the page when it shows the page. If you need the address somewhere else, for example in JavaScript or in a redirect, convert it yourself with `Route::_()`.
+
+```php
+use Joomla\CMS\Router\Route;
+
+$link = trim((string) $params->get('link', ''));
+if ($link !== '') {
+    echo '<a href="' . htmlspecialchars($link, ENT_QUOTES, 'UTF-8', false) . '">Read more</a>';
+}
+
+// Outside an href:
+$url = str_starts_with($link, 'index.php?') ? Route::_($link, false) : $link;
+```
+
+Because the value is a string, you can change an existing `astroidtext` link field to `astroidlink`. The saved links stay, and conditions such as `ngShow="[link]!=''"` keep working.
+
+### Add your own pages to the list
+
+A plugin in the group `astroid` or `system` can add a tab with the pages of its own component. It listens to three events:
+
+```php
+// 1. Add the tab
+public function onAstroidLinkSources(&$sources)
+{
+    $sources[] = ['name' => 'product', 'label' => 'Product', 'icon' => 'fa-solid fa-cart-shopping'];
+}
+
+// 2. Return the pages of the tab. $limit is the number of pages for one request.
+public function onAstroidLinkItems($source, $search, $offset, $limit, &$result)
+{
+    if ($source !== 'product') {
+        return;
+    }
+    $result = [
+        'items' => [
+            ['title' => 'Blue shirt', 'link' => 'index.php?option=com_shop&view=product&id=5', 'note' => 'Shirts'],
+        ],
+        'more' => false, // true when there are more pages after $offset + $limit
+    ];
+}
+
+// 3. Optional: the title that is shown under the input for a saved link
+public function onAstroidLinkTitle($link, $query, &$title)
+{
+    if (($query['option'] ?? '') === 'com_shop') {
+        $title = ['title' => 'Blue shirt', 'label' => 'Product'];
+    }
+}
+```
+
+The `name` of a source has lowercase letters, digits and `_` only. `note` is a small text at the right of the title, for example the category.
 
 ## astroidtextarea
 

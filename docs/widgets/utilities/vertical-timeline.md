@@ -39,10 +39,18 @@ The item configuration panel contains two tabs:
 Sets the starting date and time associated with the timeline item. This setting determines when the event or milestone begins.
 Ex: January 10, 2024
 
+Available since Astroid Pro 1.3.4: the Start Date can take its value from Dynamic Content. This applies to both the vertical Timeline and the Horizontal Timeline.
+
+:::note
+If the value cannot be read as a date, it is shown as plain text instead of a formatted date. This can happen, for example, with an older version of Astroid, where Dynamic Content gives text such as 'Published: 29 December 2026' for a date. Update Astroid to get a value that can be formatted with the Date Format option in [Time Options](#time-options).
+:::
+
 #### End Date 
 
 Sets the ending date and time of an event or milestone. This field is useful when an event takes place over a period rather than on a single date.
 Ex: End Date: March 20, 2024
+
+Available since Astroid Pro 1.3.4: like the Start Date, the End Date can take its value from Dynamic Content. A value that cannot be read as a date is shown as plain text, as described for the Start Date.
 
 > If an event is a single milestone, you can leave End Date empty.
 
@@ -78,6 +86,10 @@ Provides detailed information about the timeline item. The field includes a rich
 
 Adds a destination URL to the timeline item, allowing visitors to navigate to another page or website.
 Enter the destination URL in the Link field ex: https://astroidframe.work
+
+:::note
+For security, item links with an unsafe scheme, such as `javascript:`, are not output. This also applies to a link that comes from Dynamic Content, for example from a text custom field. Use a normal URL such as `https://` instead.
+:::
 
 #### Enable background image
 

@@ -15,14 +15,14 @@ This page shows you how to install Construction and how to build the pages of th
 | Software | Version | What Construction uses it for |
 | --- | --- | --- |
 | Joomla | 6 | |
-| [Astroid Framework](../getting-started/installation.md) | 4.0.0 or newer | The template does not run without it. |
+| [Astroid Framework](../getting-started/installation.md) | 4.0.3 or newer | The template does not run without it. |
 | [TZ Portfolio](https://docs.tzportfolio.com/getting-started/installation) | 5.1.2 or newer | Buildings, rooms, bridges, jobs and people. |
 | [Scaffold](https://tzportfolio.com/download/styles/downloadinfo/138-tpl_scaffold.html), a style for TZ Portfolio | 1.0.0 or newer | The lists and the pages of buildings, rooms, bridges and jobs, with their drawings. |
 | Add-ons for TZ Portfolio | | **Number** and **Date** for the fields. **Team & Credits** for the page with the people. **Shortlist** for the markers and the page *My list*. **Leads** (1.1.0 or newer) for a question form. **Accordion** and **Testimonials** for the text of an article. |
 | TZ Portfolio for page builders | 1.0.0 or newer | The **Projects** widget, which shows buildings, rooms and bridges on the home pages. |
-| [Astroid Pro](../astroid-pro/pro-features.md) | 1.3.3 or newer | Optional. See [Pages with Astroid Pro](#pages-with-astroid-pro). |
+| [Astroid Pro](../astroid-pro/pro-features.md) | 1.3.4 or newer | Optional. See [Pages with Astroid Pro](#pages-with-astroid-pro). |
 
-Construction 1.0.2 was tested with Joomla 6.2.2, Astroid 4.0.2, Astroid Pro 1.3.3, TZ Portfolio 5.1.2 and PHP 8.3. For the server, see the [Technical Requirements](../getting-started/technical-requirements.md) of Astroid.
+Construction 1.0.3 was tested with Joomla 6.2.2, Astroid 4.0.3, Astroid Pro 1.3.4, TZ Portfolio 5.1.3 and PHP 8.3. For the server, see the [Technical Requirements](../getting-started/technical-requirements.md) of Astroid.
 
 ## Install Construction
 

@@ -27,6 +27,10 @@ There are 3 main content sources available: Articles, Categories, and Users.
 * Order By: Choose an order option.
 * Direction: Choose descending or Ascending.
 
+:::note[Article access]
+Available since Astroid 4.0.2. Dynamic Content shows an article only to visitors who can also access the category of that article, like in Joomla. If a visitor has no access to the category, the articles of that category are not shown to this visitor.
+:::
+
 ## Joomla custom fields (Astroid 5 only)
 
 :::warning[Astroid 5 only]
@@ -64,3 +68,14 @@ For each Heading and Content field, you can click on the Dynamic icon to choose 
 ![choose-dynamic-field.png](/img/dynamic-content/choose-dynamic-field.png)
 
 > Dynamic Content has already supported for all the Astroid Widgets, in order to help you showcase the content in a flexible and effortless way. 
+
+## Troubleshooting
+
+### Articles disappeared after updating to 4.0.2
+
+Astroid 4.0.2 is a security release. Since this version, Dynamic Content shows articles only to visitors who can access the category of the article. If articles disappear from a widget after the update, check the following settings of their category:
+
+* **Access level:** Make sure the access level of the category is one that the visitor can use. For example, a category set to a level the visitor does not have will hide its articles from this visitor.
+* **Status:** Make sure the category is published. In the Articles widget, articles of categories that are not published are no longer shown.
+
+You can change both settings in Content > Categories.

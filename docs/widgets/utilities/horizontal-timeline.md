@@ -55,9 +55,15 @@ After editing an item, click **Apply Changes** to return to the item list.
 
 Sets the starting date and time of the item. The date is displayed as the item's label on the horizontal timeline, formatted according to the **Date Format** option in [Time Options](#time-options).
 
+Available since 1.3.4: the start date can also come from Dynamic Content, so you do not have to enter it by hand.
+
+If the value cannot be read as a date, it is not formatted. It is shown as text instead (HTML tags are removed). For example, with an older version of Astroid, Dynamic Content may give a text such as `Published: 29 December 2026` for a date. This text is also used as the label in the date navigation bar.
+
 #### End Date
 
 Sets the ending date and time of the item. When both Start Date and End Date are set, the label is displayed as a range, for example: `August 2024 ▸ October 2024`.
+
+Available since 1.3.4: like the start date, the end date can also come from Dynamic Content. An end date that cannot be read as a date is shown as text in the same way as described for [Start Date](#start-date).
 
 > If an event is a single milestone, leave End Date empty. If Start Date is empty, the item's **Title** is used as the label on the timeline instead.
 
@@ -96,6 +102,10 @@ Provides detailed information about the item. The field includes a rich-text edi
 - **Link**: the destination URL of the item, for example `https://astroidframe.work`.
 - **Link Text**: the text of the Read More button. The button is only displayed when both **Link** and **Link Text** are filled in.
 - **Link Target**: determines where the link opens (Default, New Window, Parent Frame, or Full body of the window).
+
+:::note
+For security, item links with an unsafe scheme, such as `javascript:`, are not output. This also applies to a link that comes from a text custom field in Dynamic Content. Use a normal URL, for example one starting with `https://`.
+:::
 
 #### Enable Background Image
 

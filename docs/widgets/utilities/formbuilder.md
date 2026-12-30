@@ -86,6 +86,10 @@ This typically happens with a **Checkbox** group where nothing is ticked, becaus
 
 ![form-builder-policy-options.jpg](../../../static/img/widgets/form-builder-policy-options.jpg)
 
+:::note Redirect URL is checked (available since 4.0.3)
+The **Redirect URL** is checked before it is used. Links that would run a script, such as `javascript:`, are not used. Enter a normal page address, for example the URL of your thank-you page.
+:::
+
 ---
 
 ### 4. 🎨 Button Options
@@ -136,6 +140,15 @@ Use the **Form Elements** section to add your form inputs.
 - **Placeholder**: Hint text inside the input
 - **Required**: Yes/No
 - **Column Size**: Control how wide the field is on desktop, tablet, mobile
+- **Take over note** (`field_note`): Available for **Text** and **Textarea** fields only. *(Available since 4.0.3)*
+
+#### Take over note
+
+The **Take over note** switch is available only for **Text** and **Textarea** fields.
+
+When the switch is **on**, the field takes over a note that another widget left, so the field is filled in automatically. When it is **off**, the field behaves like any other field.
+
+<!-- TODO: screenshot -->
 
 #### For Select, Radio, Checkbox:
 You can define multiple options, set default selected, etc.

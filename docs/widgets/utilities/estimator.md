@@ -48,3 +48,29 @@ If the formula has a mistake, the result shows a dash and the browser console sa
 Set the **Result Label**, the text before and after the result (such as `$`), the number of **Decimals** and a **Note**, for example that this is not a binding offer. The **Link** of the button can be a page, or the name of a [Popup](./popup.md) with a form, such as `#offer`.
 
 The result is worked out in the browser. It is not sent to you and it is not a safe source for a payment.
+
+### Text before the Result
+
+An emptied **Text before the Result** is respected: if you clear the field, nothing is shown before the result. The `$` sign is only the default when nothing has been saved for this setting.
+
+:::note
+Available since Astroid Pro 1.3.4. In earlier versions an emptied field fell back to `$`.
+:::
+
+### Take over a Note
+
+Available since Astroid Pro 1.3.4.
+
+The **Take over a Note** switch is in the button options and is **on by default**. When it is on, and the button has both a text and a link, the button also takes the answers and the result to a text field of the Form Builder. This is useful when the link opens a form, for example a [Popup](./popup.md) with a form, so that you receive the visitor's answers together with the message.
+
+Switch it off if the button should only open its link.
+
+<!-- TODO: screenshot of the Take over a Note switch -->
+
+:::info
+This needs a recent Astroid version that supports form notes: **Astroid 4.0.3** or **Astroid 5.0.0-beta4**. With older versions the button still works as a normal link, but the answers are simply not sent.
+:::
+
+### Button links
+
+Button links with unsafe schemes, such as `javascript:`, `data:` or `vbscript:`, are not output.

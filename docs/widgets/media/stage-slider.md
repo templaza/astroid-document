@@ -4,10 +4,10 @@ sidebar_position: 17
 
 # Stage Slider
 
-The **Stage Slider** widget is a hero made of photo panels. One panel is open and shows its headline, text, key figures and button. The other panels stand next to it as tall photo tabs with an upright label, and a click opens them. Use it at the top of a page for seasons, destinations, rooms, services or projects.
+The **Stage Slider** widget is a full-width hero made of photo panels. The open panel shows its headline, text, facts and a button. The other panels stand next to it as tall photo tabs with an upright label, and a click opens them. Use it at the top of a page for seasons, destinations, rooms, services or projects.
 
 :::info
-This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md), since version 1.3.3. It works with **Astroid 4 and Astroid 5**.
+This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md). Available since version 1.3.4. It works with **Astroid 4 and Astroid 5**.
 :::
 
 ![Four panels, the first one is open with a headline, a text, a button and three figures](/img/widgets/v5/stage-slider.jpg)
@@ -54,6 +54,10 @@ sunrise in April | 6:10
 
 The panels can also be filled with [Dynamic Content](../../astroid-pro/dynamic-content.md), for example one panel for each article of a category. Set the source in the **Advanced** tab of a panel.
 
+:::note
+Links in the panels are checked before they are output. A link with an unsafe scheme such as `javascript:`, `data:` or `vbscript:` is not output. This also applies to links that come from Dynamic Content, for example from a text custom field.
+:::
+
 ## Layout
 
 | Setting | Default | What it does |
@@ -95,5 +99,6 @@ The panels can also be filled with [Dynamic Content](../../astroid-pro/dynamic-c
 - When the widget has less than 768px of width, on a phone or in a narrow column, the photo is on top, the tabs are a row below it and the text comes last. From six panels on, the tabs take two rows.
 - Visitors can use the arrow keys, **Home** and **End** when a tab has the keyboard focus, and swipe on a phone.
 - Visitors who ask their device for less motion see no animation and no autoplay.
+- Links in the panels are checked, and links with unsafe schemes such as `javascript:` are not output (see [Panels](#panels)).
 - The widget differs from the [Accordion Slider](./accordion-slider.md): that one is a row of cards with a top bar, this one is a hero without borders where the closed panels are the navigation.
 - For developers: when another panel opens, the widget fires the event `astroid:stage-slider:change` on its root element `.as-stage-slider`. `event.detail.index` is the number of the panel, counted from 0. A template can use it, for example, to change colors with the panel.

@@ -32,10 +32,23 @@ This widget is part of [Astroid Pro](../../astroid-pro/pro-features.md), since v
 | --- | --- |
 | **Open the Popup** | **On a click**, **After a time**, **While scrolling** or **When the visitor is about to leave**. |
 | **Name for Links** | A word such as `offer`. Every link to `#offer`, in a menu, a button or an article, then opens this popup. |
-| **Button Text**, **Button Style** | The button that opens the popup. Leave the text empty if only your own links open it. |
+| **Button Text**, **Button Style** | The button that opens the popup. Leave the text empty if only your own links open it. See [Button Text](#button-text) below. |
 | **Wait**, **Part of the Page** | When the popup opens by itself. |
 
 "About to leave" is noticed when the mouse moves out of the top of the page, so it does not work on phones.
+
+### Button Text
+
+The **Button Text** option sets the label of the button that opens the popup.
+
+- If you empty the **Button Text**, no trigger button is shown on the page.
+- **Open** is only used as the default text when nothing was saved for this option yet.
+
+This is useful when the popup is opened another way, for example by a link to the [name for links](#opening) such as `#offer` in a menu, a button or an article, or when the popup opens by itself after a time, while scrolling or when the visitor is about to leave.
+
+:::note
+Changed in version 1.3.4: before, a Popup with empty button text still showed an "Open" button. If you rely on the empty text to hide the button, update to 1.3.4 or later.
+:::
 
 ## Frequency and Dates
 

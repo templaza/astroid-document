@@ -38,6 +38,11 @@ You can create custom.css file and add it to your template. This file will be lo
    - `/media/templates/site/your_template_name/css/custom.css`
    - `/templates/your_template_name/css/custom.css`
 
+:::note Available since 4.0.3
+- If `custom.css` is also listed in `Custom CSS Files`, it is loaded only once. Astroid no longer loads it a second time.
+- Spaces after a file path are trimmed, so a path with trailing spaces no longer leads to a 404 error.
+:::
+
 ![custom-css-files.jpg](../../static/img/custom-code/custom-css-files.jpg)
 
 ### To create a custom.scss file:

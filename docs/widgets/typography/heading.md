@@ -30,6 +30,21 @@ The **Heading Widget** is used to add titles or headings to your layout. These c
 - Use the **Title** field to type the heading you want to display.  
   _Example: “Featured Products”_
 
+#### Title Source
+
+_Available since 4.0.3._
+
+Use the **Title Source** option (`title_source`) to choose where the heading text comes from:
+
+- **Custom** (default) – shows the title you typed in the **Title** field.
+- **Page** – shows the title of the current page:
+    - the page heading or the menu item title, or
+    - for pages below a menu item (for example, an article), the last breadcrumb name.
+
+<!-- TODO: screenshot of the Title Source option -->
+
+💡 _**Page** is useful when you want a single Heading widget in a layout that serves all inner pages. The heading then follows the page that is being viewed, so you do not need a separate Heading widget for each page._
+
 ---
 
 ### 2. **Make the Heading Clickable (Optional)**
@@ -37,6 +52,10 @@ The **Heading Widget** is used to add titles or headings to your layout. These c
 - Turn on the **Use Link** switch if you want the heading to link to another page.
 - Fill in the **Link** field with the URL.  
   _Example: `/products`_
+
+:::note
+Since Astroid 4.0.3, links that would run a script, such as `javascript:`, are no longer printed in the heading link.
+:::
 
 ---
 
@@ -79,6 +98,7 @@ The **Heading Widget** is used to add titles or headings to your layout. These c
 
 - Use **`h1`** for your main page heading only.
 - Pair icons with text for better visual appeal.
+- Set **Title Source** to **Page** if one Heading widget in your layout should show the title of every inner page.
 - If the heading does not show on the frontend, check the **Assignment Settings** to make sure it is assigned to the correct pages.
 
 ---
@@ -94,6 +114,7 @@ Let’s say you want a heading that says:
 
 | Setting              | Value                  |
 |----------------------|------------------------|
+| **Title Source**     | Custom                 |
 | **Title**            | Featured Products      |
 | **Use Link**         | ON                     |
 | **Link**             | `/products`            |
@@ -101,4 +122,3 @@ Let’s say you want a heading that says:
 | **Icon**             | Trophy (`fa-trophy`)   |
 | **HTML Element**     | `h2`                   |
 | **Font Style**       | Bold, 32px, optional   |
-

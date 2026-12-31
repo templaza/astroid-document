@@ -22,7 +22,7 @@ This page shows you how to install Construction and how to build the pages of th
 | TZ Portfolio for page builders | 1.0.0 or newer | The **Projects** widget, which shows buildings, rooms and bridges on the home pages. |
 | [Astroid Pro](../astroid-pro/pro-features.md) | 1.3.4 or newer | Optional. See [Pages with Astroid Pro](#pages-with-astroid-pro). |
 
-Construction 1.0.3 was tested with Joomla 6.2.2, Astroid 4.0.3, Astroid Pro 1.3.4, TZ Portfolio 5.1.3 and PHP 8.3. For the server, see the [Technical Requirements](../getting-started/technical-requirements.md) of Astroid.
+Construction 1.0.4 was tested with Joomla 6.2.2, Astroid 4.0.3, Astroid Pro 1.3.4, TZ Portfolio 5.1.3 and PHP 8.3. For the server, see the [Technical Requirements](../getting-started/technical-requirements.md) of Astroid.
 
 ## Install Construction
 

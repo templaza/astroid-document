@@ -17,12 +17,12 @@ This page shows you how to install Educab and how to build the pages of the [dem
 | Joomla | 6 | |
 | [Astroid Framework](../getting-started/installation.md) | 4.0.3 or newer | The template does not run without it. |
 | [TZ Portfolio](https://docs.tzportfolio.com/getting-started/installation) | 5.1.3 or newer | Programmes, master's degrees, subjects and people. |
-| Syllabus, a [style for TZ Portfolio](https://tzportfolio.com/download/styles.html) | 1.0.0 or newer | The lists and the pages of programmes and subjects, and the timetable. |
+| Syllabus, a [style for TZ Portfolio](https://tzportfolio.com/download/styles.html) | 1.0.1 or newer | The lists and the pages of programmes and subjects, and the timetable. |
 | Add-ons for TZ Portfolio | | **Number** and **Date** for the fields. **Team & Credits** for the people. **Shortlist** for the bookmarks and the page *My list*. **Leads** (1.1.0 or newer) for the question form of a master's degree. **Accordion** and **Testimonials** for the questions and the quotes of an article. |
 | [TZ Portfolio for page builders](https://tzportfolio.com/download/integrations.html) | 1.0.0 or newer | The **Projects** widget, which shows programmes and subjects on the home pages. |
 | [Astroid Pro](../astroid-pro/pro-features.md) | 1.3.4 or newer | Optional. See [Pages with Astroid Pro](#pages-with-astroid-pro). |
 
-Educab 1.0.1 was tested with Joomla 6.2.2, Astroid 4.0.3, Astroid Pro 1.3.4, TZ Portfolio 5.1.3 and PHP 8.3. For the server, see the [Technical Requirements](../getting-started/technical-requirements.md) of Astroid.
+Educab 1.0.2 was tested with Joomla 6.2.2, Astroid 4.0.3, Astroid Pro 1.3.4, TZ Portfolio 5.1.3 and PHP 8.3. For the server, see the [Technical Requirements](../getting-started/technical-requirements.md) of Astroid.
 
 ## Install Educab
 

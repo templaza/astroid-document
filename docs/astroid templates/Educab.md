@@ -8,7 +8,7 @@ sidebar_position: 6
 
 ![The home pages of Educab and its other pages](/img/astroid-templates/educab-overview.jpg)
 
-This page shows you how to install Educab and how to build the pages of the demo. Features that belong to Astroid itself are not explained again here: you find a link to their own page instead.
+This page shows you how to install Educab and how to build the pages of the [demo](https://educab.astroidframe.work/). Features that belong to Astroid itself are not explained again here: you find a link to their own page instead.
 
 ## What you need
 
@@ -22,7 +22,7 @@ This page shows you how to install Educab and how to build the pages of the demo
 | [TZ Portfolio for page builders](https://tzportfolio.com/download/integrations.html) | 1.0.0 or newer | The **Projects** widget, which shows programmes and subjects on the home pages. |
 | [Astroid Pro](../astroid-pro/pro-features.md) | 1.3.4 or newer | Optional. See [Pages with Astroid Pro](#pages-with-astroid-pro). |
 
-Educab 1.0.0 was tested with Joomla 6.2.2, Astroid 4.0.3, Astroid Pro 1.3.4, TZ Portfolio 5.1.3 and PHP 8.3. For the server, see the [Technical Requirements](../getting-started/technical-requirements.md) of Astroid.
+Educab 1.0.1 was tested with Joomla 6.2.2, Astroid 4.0.3, Astroid Pro 1.3.4, TZ Portfolio 5.1.3 and PHP 8.3. For the server, see the [Technical Requirements](../getting-started/technical-requirements.md) of Astroid.
 
 ## Install Educab
 
